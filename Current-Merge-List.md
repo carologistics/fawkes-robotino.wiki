@@ -20,9 +20,11 @@ origin/dhabering/cx-retry-decision
 origin/msonnet/skiller-state
 origin/nlimpert/laser_ethernet_config
 origin/nlimpert/laser-filters2019
+origin/nlimpert/mps-laser-gen-non-static
 origin/nlimpert/robotino_limits
 origin/nlimpert/use_laser_pointclouds_in_ros
 origin/nobuild/nlimpert/goto_fix
+origin/tviehmann/cx-formulate-goals-while-holding
 origin/tviehmann/cx-increase-clear-bs-priority
 origin/vmatare/tag_vision_cleanup
 ```
