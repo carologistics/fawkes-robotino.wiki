@@ -13,6 +13,7 @@ origin/vmatare/ros-tf_dont_croak_on_quaternions
 # fawkes-robotino
 ## merged once
 ```
+origin/common/lasers-ethernet
 origin/dhabering/cx-retry-decision
 origin/msonnet/skiller-state
 origin/nlimpert/laser-filters2019
