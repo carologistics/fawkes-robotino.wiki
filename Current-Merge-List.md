@@ -1,10 +1,10 @@
 # fawkes
 ## merged once
 ```
-  remotes/origin/dhabering/lua-exit-before-reset
-  remotes/origin/master
-  remotes/origin/thofmann/clips-robot-memory-catch-bsoncxx-exception
-  remotes/origin/vmatare/ros-tf_dont_croak_on_quaternions
+origin/dhabering/lua-exit-before-reset
+origin/master
+origin/thofmann/clips-robot-memory-catch-bsoncxx-exception
+origin/vmatare/ros-tf_dont_croak_on_quaternions
 ```
 ## always update
 ```
@@ -13,12 +13,13 @@
 # fawkes-robotino
 ## merged once
 ```
-  remotes/origin/nlimpert/laser-filters2019
-  remotes/origin/nlimpert/robotino_limits
-  remotes/origin/nlimpert/use_laser_pointclouds_in_ros
-  remotes/origin/nobuild/nlimpert/goto_fix
-  remotes/origin/tviehmann/cx-increase-clear-bs-priority
-  remotes/origin/vmatare/tag_vision_cleanup
+origin/dhabering/cx-retry-decision
+origin/nlimpert/laser-filters2019
+origin/nlimpert/robotino_limits
+origin/nlimpert/use_laser_pointclouds_in_ros
+origin/nobuild/nlimpert/goto_fix
+origin/tviehmann/cx-increase-clear-bs-priority
+origin/vmatare/tag_vision_cleanup
 ```
 
 ## always update
