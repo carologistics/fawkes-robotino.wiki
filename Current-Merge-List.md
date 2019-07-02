@@ -14,6 +14,7 @@ origin/vmatare/ros-tf_dont_croak_on_quaternions
 ## merged once
 ```
 origin/dhabering/cx-retry-decision
+origin/msonnet/skiller-state
 origin/nlimpert/laser-filters2019
 origin/nlimpert/robotino_limits
 origin/nlimpert/use_laser_pointclouds_in_ros
