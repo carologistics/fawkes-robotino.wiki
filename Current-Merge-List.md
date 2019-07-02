@@ -9,6 +9,7 @@ origin/vmatare/ros-tf_dont_croak_on_quaternions
 ```
 ## always update
 ```
+origin/master
 ```
 
 # fawkes-robotino
@@ -39,6 +40,7 @@ origin/vmatare/tag_vision_cleanup
 
 ## always update
 ```
+origin/master
 ```
 
 ## feature branches to merge
