@@ -15,6 +15,7 @@ origin/vmatare/ros-tf_dont_croak_on_quaternions
 ## merged once
 ```
 origin/dbosen/rc_2019_map
+origin/dhabering/cx-distance-check
 origin/dhabering/cx-retry-decision
 origin/msonnet/skiller-state
 origin/nlimpert/laser_ethernet_config
