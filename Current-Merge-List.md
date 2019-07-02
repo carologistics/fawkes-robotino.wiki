@@ -2,6 +2,7 @@
 ## merged once
 ```
 origin/dhabering/lua-exit-before-reset
+origin/dhabering/robotino-sensor-moving-average
 origin/master
 origin/thofmann/clips-robot-memory-catch-bsoncxx-exception
 origin/vmatare/ros-tf_dont_croak_on_quaternions
