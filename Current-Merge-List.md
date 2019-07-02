@@ -17,7 +17,6 @@
   remotes/origin/nlimpert/robotino_limits
   remotes/origin/nlimpert/use_laser_pointclouds_in_ros
   remotes/origin/nobuild/nlimpert/goto_fix
-  remotes/origin/tviehmann/cc-fix
   remotes/origin/tviehmann/cx-increase-clear-bs-priority
   remotes/origin/vmatare/tag_vision_cleanup
 ```
