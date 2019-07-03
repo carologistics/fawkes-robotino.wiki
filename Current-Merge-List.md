@@ -55,6 +55,7 @@ origin/nlimpert/use_laser_pointclouds_in_ros
 origin/nobuild/nlimpert/goto_fix
 origin/nlimpert/wait_after_goto_in_drive_to
 
+origin/tviehmann/cx-block-formulating-dupe-goals
 origin/tviehmann/cx-formulate-goals-while-holding
 origin/tviehmann/cx-increase-clear-bs-priority
 
