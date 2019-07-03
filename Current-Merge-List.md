@@ -47,7 +47,6 @@ origin/neltester/goto_waiting_regex_fix
 origin/neltester/remove_unused_parameter
 origin/neltester/rework_drive_into_field
 
-origin/nlimpert/laser_ethernet_config
 origin/nlimpert/laser-filters2019
 origin/nlimpert/mps-laser-gen-non-static
 origin/nlimpert/robotino_limits
@@ -60,10 +59,8 @@ origin/tviehmann/cx-formulate-goals-while-holding
 origin/tviehmann/cx-increase-clear-bs-priority
 
 origin/vmatare/conveyor_align_switch_realsense
-origin/vmatare/conveyor_align_speedup
-origin/vmatare/conveyor_plane_exception
 origin/vmatare/pick_put_safe_transform
-origin/vmatare/tag_vision_cleanup
+origin/vmatare/shelf_pick_x_movement
 origin/vmatare/tag_vision_rc19
 
 origin/thofmann/rc19-crypto-key
