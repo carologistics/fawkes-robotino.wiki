@@ -59,6 +59,8 @@ origin/tviehmann/cx-block-formulating-dupe-goals
 origin/tviehmann/cx-formulate-goals-while-holding
 origin/tviehmann/cx-increase-clear-bs-priority
 
+origin/vmatare/conveyor_align_switch_realsense
+origin/vmatare/conveyor_align_speedup
 origin/vmatare/conveyor_plane_exception
 origin/vmatare/pick_put_safe_transform
 origin/vmatare/tag_vision_cleanup
