@@ -26,6 +26,8 @@ origin/msonnet/more_verbose_arduino_reflash
 origin/msonnet/shelf_pick_revised
 origin/msonnet/skiller-state
 
+origin/neltester/rework_drive_into_field
+
 origin/nlimpert/laser_ethernet_config
 origin/nlimpert/laser-filters2019
 origin/nlimpert/mps-laser-gen-non-static
@@ -37,7 +39,9 @@ origin/tviehmann/cx-formulate-goals-while-holding
 origin/tviehmann/cx-increase-clear-bs-priority
 
 origin/vmatare/conveyor_plane_exception
+origin/vmatare/pick_put_safe_transform
 origin/vmatare/tag_vision_cleanup
+origin/vmatare/tag_vision_rc19
 ```
 
 ## always update
@@ -46,4 +50,6 @@ origin/master
 ```
 
 ## feature branches to merge
-origin/neltester/rework_drive_into_field
+```
+
+```
