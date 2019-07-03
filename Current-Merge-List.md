@@ -6,6 +6,7 @@ origin/dhabering/robotino-sensor-moving-average
 origin/master
 origin/thofmann/clips-robot-memory-catch-bsoncxx-exception
 origin/vmatare/ros-tf_dont_croak_on_quaternions
+origin/dhabering/cx-plan-action-resource-locks
 ```
 ## always update
 ```
@@ -20,6 +21,7 @@ origin/dhabering/cx-distance-check
 origin/dhabering/cx-retry-decision
 origin/dhabering/ignore-puck-check
 origin/dhabering/cx-ignore-puck-check-in-retry
+origin/dhabering/cx-plan-action-resource-lcoks
 
 origin/msonnet/arduino_calibration
 origin/msonnet/more_verbose_arduino_reflash
