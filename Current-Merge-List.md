@@ -19,6 +19,7 @@ origin/dbosen/rc_2019_map
 origin/dhabering/cx-distance-check
 origin/dhabering/cx-retry-decision
 origin/dhabering/ignore-puck-check
+origin/dhabering/cx-ignore-puck-check-in-retry
 
 origin/msonnet/arduino_calibration
 origin/msonnet/more_verbose_arduino_reflash
