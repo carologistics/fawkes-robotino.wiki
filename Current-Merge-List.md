@@ -37,6 +37,7 @@ origin/nlimpert/mps-laser-gen-non-static
 origin/nlimpert/robotino_limits
 origin/nlimpert/use_laser_pointclouds_in_ros
 origin/nobuild/nlimpert/goto_fix
+origin/nlimpert/wait_after_goto_in_drive_to
 
 origin/tviehmann/cx-formulate-goals-while-holding
 origin/tviehmann/cx-increase-clear-bs-priority
