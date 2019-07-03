@@ -1,5 +1,5 @@
 # fawkes
-## NEW BRANCHES
+## New branches
 put branches you want merged here!
 ```
 
@@ -19,7 +19,7 @@ origin/master
 ```
 
 # fawkes-robotino
-## NEW BRANCHES
+## New branches
 put branches you want merged here!
 ```
 
