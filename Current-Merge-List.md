@@ -26,6 +26,8 @@ put branches you want merged here!
 ```
 ## merged once
 ```
+origin/cgollok/realsense_cfg_delay_between_errors
+
 origin/dbosen/rc_2019_map
 origin/dhabering/cx-distance-check
 origin/dhabering/cx-retry-decision
