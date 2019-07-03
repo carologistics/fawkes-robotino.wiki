@@ -29,7 +29,9 @@ put branches you want merged here!
 origin/cgollok/realsense_cfg_delay_between_errors
 
 origin/dbosen/rc_2019_map
+
 origin/dhabering/cx-distance-check
+origin/dhabering/cx-fix-mps-side-free-on-broken-mps
 origin/dhabering/cx-retry-decision
 origin/dhabering/ignore-puck-check
 origin/dhabering/cx-ignore-puck-check-in-retry
@@ -41,6 +43,7 @@ origin/msonnet/shelf_pick_revised
 origin/msonnet/skiller-state
 
 origin/neltester/debug_in_goto
+origin/neltester/goto_waiting_regex_fix
 origin/neltester/remove_unused_parameter
 origin/neltester/rework_drive_into_field
 
