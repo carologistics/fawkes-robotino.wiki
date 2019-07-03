@@ -1,4 +1,9 @@
 # fawkes
+## NEW BRANCHES
+put branches you want merged here!
+```
+
+```
 ## merged once
 ```
 origin/dhabering/lua-exit-before-reset
@@ -14,6 +19,11 @@ origin/master
 ```
 
 # fawkes-robotino
+## NEW BRANCHES
+put branches you want merged here!
+```
+
+```
 ## merged once
 ```
 origin/dbosen/rc_2019_map
@@ -53,7 +63,3 @@ origin/vmatare/tag_vision_rc19
 origin/master
 ```
 
-## feature branches to merge
-```
-
-```
