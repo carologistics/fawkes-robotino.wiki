@@ -3,6 +3,7 @@
 put branches you want merged here!
 ```
 origin/neltester/puck_check_in_shelf_pick
+origin/nlimpert/ros_navigator_fail_on_unavailability
 ```
 ## merged once
 ```
