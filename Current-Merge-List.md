@@ -1,7 +1,6 @@
 # fawkes
 ## New branches
 put branches you want merged here!
-origin/nlimpert/map_laser_filter_improvement
 ```
 
 ```
@@ -13,6 +12,7 @@ origin/master
 origin/thofmann/clips-robot-memory-catch-bsoncxx-exception
 origin/vmatare/ros-tf_dont_croak_on_quaternions
 origin/dhabering/cx-plan-action-resource-locks
+origin/nlimpert/map_laser_filter_improvement
 ```
 ## always update
 ```
