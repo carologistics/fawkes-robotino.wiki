@@ -60,6 +60,7 @@ origin/tviehmann/cx-formulate-goals-while-holding
 origin/tviehmann/cx-increase-clear-bs-priority
 
 origin/vmatare/conveyor_align_switch_realsense
+origin/vmatare/conveyor_pose_laserline_selection
 origin/vmatare/pick_put_safe_transform
 origin/vmatare/shelf_pick_x_movement
 origin/vmatare/tag_vision_rc19
