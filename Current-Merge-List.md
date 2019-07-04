@@ -27,6 +27,8 @@ put branches you want merged here!
 ```
 ## merged once
 ```
+origin/common/cx-add-type-to-wm-facts
+
 origin/cgollok/realsense_cfg_delay_between_errors
 
 origin/dbosen/rc_2019_map
