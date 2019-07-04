@@ -68,6 +68,7 @@ origin/tviehmann/cx-increase-clear-bs-priority
 origin/tviehmann/cx-ignore-deadline
 
 origin/vmatare/conveyor_align_switch_realsense
+origin/vmatare/conveyor_plane_cropbox_depth
 origin/vmatare/conveyor_pose_laserline_selection
 origin/vmatare/pick_put_safe_transform
 origin/vmatare/shelf_pick_x_movement
