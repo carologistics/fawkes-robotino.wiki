@@ -31,6 +31,7 @@ origin/cgollok/realsense_cfg_delay_between_errors
 origin/dbosen/rc_2019_map
 
 origin/dhabering/cx-distance-check
+origin/dhabering/cx-enhance-timeout-timer
 origin/dhabering/cx-fix-continuation-goals
 origin/dhabering/cx-fix-mps-side-free-on-broken-mps
 origin/dhabering/cx-retry-decision
@@ -62,6 +63,7 @@ origin/nlimpert/ros_navigator_fail_on_unavailability
 origin/tviehmann/cx-block-formulating-dupe-goals
 origin/tviehmann/cx-formulate-goals-while-holding
 origin/tviehmann/cx-increase-clear-bs-priority
+origin/tviehmann/cx-ignore-deadline
 
 origin/vmatare/conveyor_align_switch_realsense
 origin/vmatare/conveyor_pose_laserline_selection
