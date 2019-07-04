@@ -2,8 +2,7 @@
 ## New branches
 put branches you want merged here!
 ```
-origin/neltester/puck_check_in_shelf_pick
-origin/nlimpert/ros_navigator_fail_on_unavailability
+
 ```
 ## merged once
 ```
@@ -48,6 +47,7 @@ origin/neltester/debug_in_goto
 origin/neltester/goto_waiting_regex_fix
 origin/neltester/remove_unused_parameter
 origin/neltester/rework_drive_into_field
+origin/neltester/puck_check_in_shelf_pick
 
 origin/nlimpert/laser-filters2019
 origin/nlimpert/mps-laser-gen-non-static
@@ -56,6 +56,7 @@ origin/nlimpert/use_laser_pointclouds_in_ros
 origin/nobuild/nlimpert/goto_fix
 origin/nlimpert/wait_after_goto_in_drive_to
 origin/nlimpert/laser-calibration
+origin/nlimpert/ros_navigator_fail_on_unavailability
 
 origin/tviehmann/cx-block-formulating-dupe-goals
 origin/tviehmann/cx-formulate-goals-while-holding
