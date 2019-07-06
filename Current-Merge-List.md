@@ -2,8 +2,8 @@
 ## New branches
 put branches you want merged here!
 ```
-origin/neltester/fix_mps_interaction_for_gripping
-origin/neltester/reduce_turn_angles_for_mps_align
+ONLY FOR A TEST GAME
+origin/neltester/motor_move_disable_catch
 ```
 ## merged once
 ```
