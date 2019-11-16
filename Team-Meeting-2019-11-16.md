@@ -7,4 +7,12 @@
 1. Technical goals for the next season
 1. Misc
 
+## Attendees
+* Tarik
+* Morian
+* David
+* Sebastian
+* Till
+* Mike
+
 ## Action Items
