@@ -6,7 +6,7 @@ Till
 Tarik
 David
 Sebastian
-Nick (?)
+Nick
 Victor (?)
 Mostafa (?)
 2. Technical goals for the next season
