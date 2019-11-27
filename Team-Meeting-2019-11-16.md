@@ -7,7 +7,7 @@ Tarik
 David
 Sebastian
 Nick
-Victor (?)
+Victor 
 Mostafa (?)
 2. Technical goals for the next season
 robotino 4 incl. documentation (check for i7 upgrade) whole team, wifi antenna if laptop is removed, replace laptop with nuc
