@@ -8,7 +8,7 @@ David
 Sebastian
 Nick
 Victor 
-Mostafa (?)
+Mostafa
 2. Technical goals for the next season
 robotino 4 incl. documentation (check for i7 upgrade) whole team, wifi antenna if laptop is removed, replace laptop with nuc
 vision: slide put and shelf pick improvement (simple machine learning) (task for a new member)
