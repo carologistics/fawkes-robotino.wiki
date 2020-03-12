@@ -13,7 +13,7 @@ Participants:
 * Victor
 * (Nick)
 
-Definition HotPhase: meet weekly, give notice, if you cannot attend
+Definition HotPhase: meet 1.5 times ever week, give notice, if you cannot attend
 Definition very HotPhase: adjust schedules to visit more frequently
 Definition extremely HotPhase: requires a reason not to come
 
