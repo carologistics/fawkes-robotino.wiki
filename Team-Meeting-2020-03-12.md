@@ -89,6 +89,7 @@ Agenda:
       * lots of tools (multimeter, cable cutter, ...)
       * USB sticks for NNs
       * better storage boxes for gripper
+      * ODrive
   * first Roadmap until Bordeaux
     * see above
   * Misc:
@@ -100,3 +101,40 @@ Agenda:
       * TensorFlow light could be promising
     * presentation aftermovie 2019
     * bbq/pizza + booze
+
+GitHub issue recap (old to new):
+Fawkes-Robotino:
+ * branch cleanup - keep up the good work
+ * enter field - wait if other robots are in the insertion zone on agent level (Cindy)
+ * CI tests: for agent only, for now
+ * Conveyor pose, HV failed - low priority, but Victor will have a look
+ * prefer back-laser over front - probably not worth, close it with comment
+ * remember tag for conveyor pose TF - maybe just to boost initial estimate
+ * wrong function min() - nitpicky - Victor takes care
+ * revisit action selection - Mostafa
+ * docker causes problemns on shutdown - Till
+ * revisit exec monitoring - Till Mostafa Tarik
+ * record images at start of gripping - Daniel (taking over Daniels work)
+ * revisit half finished products facing product tracking - discuss later
+ * rework arduino plugin - hard task, not urgent but we could gain flexibility from having a good design
+ * adapt arduino firmware to new microcontroller - probably already fixed
+ * TensorFlow plugin - might become obsolete with Yolo (Sebastian, Daniel)
+ * stop filling ring stations during late game - closed, will be handled via promises and requests
+ * improve manipulation speed (icp iterations) - probably fixed, Victor takes a last look
+ * Calibration distance of gripper movements - David is working on it
+ * enhance timeout on DOWNed MPS - rework timeouts and DOWN mps handling (Tarik)
+ * monitoring failed gotos - no agent concern, but revisit discarding policies
+ * monitor points on slide put - revisit if problem appears
+ * reduce gripper movements - already merged
+ * reduce mps turning when searching tags - Sebastian
+ * laser line lag when drive_to_machine_point - Sebastian
+ * remove hardcoded shelf offset - Sebastian via Yolo
+ * early products block CS - Cindy
+ * naming bots - HUGE problem
+ * waiting position naming conventions - Tarik
+ * waiting positions on same point - no issue, should be handled by tolerances
+ * gripper timeout in simulation - core issue
+Hardware:
+ * wifi setup - closed
+ * ODrive - future work (ask Nick, maybe get one to test it)
+ * barcode scanner for workpiece detection - just use RealSense picture
