@@ -40,5 +40,6 @@ Agenda:
   * first Roadmap until Bordeaux
     * to be discussed
   * Misc:
+    * short recap of meeting with LARG (UT)
     * presentation aftermovie 2019
     * bbq/pizza + booze
