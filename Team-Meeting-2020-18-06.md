@@ -45,7 +45,8 @@ RCLL Aachen:
   * Troubles in connecting the Robotinos to the RefBox
   * apply the other hardware
 * traditional: Who will be here next season?
-
+RFC:
+ * planned to finish this month, new round of feedback next week
 Misc:
 * Caros Outdoor Meet Up
   * meet next thursday evening (depending on whether)
