@@ -16,6 +16,7 @@ RCLL Aachen:
 * Summer/Spring School to benefit founding of new teams
 * update on storage station
 * update on Robotino 4 setup
+* traditional: Who will be here next season?
 
 Misc:
 * Caros Outdoor Meet Up
