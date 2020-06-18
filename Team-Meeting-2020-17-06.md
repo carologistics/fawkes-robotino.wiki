@@ -14,6 +14,8 @@ RCLL Aachen:
 
 2021 Season:
 * Summer/Spring School to benefit founding of new teams
+* update on storage station
+* update on Robotino 4 setup
 
 Misc:
 * Caros Outdoor Meet Up
