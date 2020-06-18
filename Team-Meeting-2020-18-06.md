@@ -4,6 +4,13 @@ Date: Thursday, 17.06.2020 16:00
 
 Participants:
 * Sebastian
+* Nick
+* Mike
+* Daniel
+* Cindy
+* Till
+* David
+* Tarik
 
 RCLL Aachen:
 * current state of the RCLL (as we know)
