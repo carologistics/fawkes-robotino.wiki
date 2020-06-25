@@ -1,1 +1,1 @@
-Look to the right!
+See pages list on the right!
