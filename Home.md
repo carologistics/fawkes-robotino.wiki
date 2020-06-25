@@ -1,1 +1,1 @@
-Welcome to the fawkes-robotino wiki!
+Look to the right!
