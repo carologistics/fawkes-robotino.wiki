@@ -7,5 +7,5 @@ Participants:
 Feedback RefBox:
 
 Follow Up on Hackathon:
-* Goals: Robotino 4, new gripper testing, test games, BBQ, Beer and shenanigans
+* Goals: Robotino 4, new gripper testing, workpiece detection,test games, BBQ, Beer and shenanigans
 * Mid August
