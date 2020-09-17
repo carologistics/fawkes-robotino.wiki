@@ -9,12 +9,12 @@ Please, feel free to add your ideas and/or comments
 
 
 Team Wish list:
-- Tech
+ Tech
  - Battaries       **** 
  - Axis            **    
  - 3D printer      **    
  - Own Robots      *     
-- Yearly
+ Yearly
  - Trav. Money       ***    
  - Shirts each year  ***    
  - Prototyping       ***
