@@ -15,33 +15,34 @@ Team Wish list:
  - Axis            **    
  - 3D printer      **    
  - Own Robots      *     
+
  Yearly:
  - Trav. Money       ***    
  - Shirts each year  ***    
  - Prototyping       ***
-
+----------------------------------------------
 
 What We Can Offer to Sponsors:
   - Team Shirt (where on the shirt, logo size)
   - Website
   - On the robot (where on the shirt, logo size)
   
-
+-----------------------------------------------
 Pitching: 
   - Rollout Event
 
-
+----------------------------------------------
 We are Interested In:
 - Igus (No contract; promising; axis, consulting: gripper weights, 3D printing, Wiring)      ****  
 - Magazino ( Ended in March2019; interest? still to be determined, follow up through Till)   ?         
 - AVGR (No contract; )                                                                       ?
 - SICK                                                                                       ?
 
-
+---------------------------------------------
 Events:
  - RCLL CFP  ( around Nov? )
  - GOP CFP (around Nov?)
-
+---------------------------------------------
 
 Randoms points coming up:
  - We need to have a meeting to formalize what we can offer the sponsors (tiers) and who are we interested in
