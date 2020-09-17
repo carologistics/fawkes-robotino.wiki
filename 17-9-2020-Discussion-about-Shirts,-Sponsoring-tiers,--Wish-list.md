@@ -1,4 +1,4 @@
-These are some of the points that came up from a discussion started about team shirt for the new members, escalating to related points in the decision. 
+These are some of the points that came up from a discussion started about team shirt for the new members, escalating to related decisions. 
 
 Please, feel free to add your ideas and/or comments
 
@@ -10,14 +10,14 @@ Please, feel free to add your ideas and/or comments
 
 Team Wish list:
 - Tech
- ****  - Battaries
- **    - Axis 
- **    - 3D printer
- *     - Own Robots 
+ - Battaries       **** 
+ - Axis            **    
+ - 3D printer      **    
+ - Own Robots      *     
 - Yearly
- ***    - Trav. Money
- ***    - Shirts each year
-        - Prototyping
+ - Trav. Money       ***    
+ - Shirts each year  ***    
+ - Prototyping       ***
 
 
 What We Can Offer to Sponsors:
@@ -30,17 +30,16 @@ Pitching:
   - Rollout Event
 
 
-We are Intrested In:
-****  - Igus (No contract; promising; axis, consulting: gripper weights, 3D printing, Wiring)
-?     - Magazino ( Ended in March2019 ; interest? still to be determined, follow up through Till)
-?     - AVGR (No contract; )
-?     - SICK
+We are Interested In:
+- Igus (No contract; promising; axis, consulting: gripper weights, 3D printing, Wiring)      ****  
+- Magazino ( Ended in March2019; interest? still to be determined, follow up through Till)   ?         
+- AVGR (No contract; )                                                                       ?
+- SICK                                                                                       ?
 
 
 Events:
  - RCLL CFP  ( around Nov? )
  - GOP CFP (around Nov?)
-
 
 
 Randoms points coming up:
