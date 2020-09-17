@@ -3,10 +3,11 @@ These are some of the points that came up from a discussion started about team s
 Please, feel free to add your ideas and/or comments
 
 
--Shirts Topic:
-  Option 1: Print simple shirts for now; finalized shirts when the sponsor list is finalized (when latest?)
-  Option 2: remove undetermined sponsors and print now for new members
+Shirts Topic:
+ - Option 1: Print simple shirts for now; finalized shirts when the sponsor list is finalized (when latest?)
+ - Option 2: remove undetermined sponsors and print now for new members
 
+---------------------------------------------
 
 Team Wish list:
 
