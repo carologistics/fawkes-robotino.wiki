@@ -12,7 +12,8 @@ Shirts Topic:
 Team Wish list:
 
  Tech:
- - Battaries       **** 
+ - Batteries       **** 
+ - Team Laptops    ***
  - Axis            **    
  - 3D printer      **    
  - Own Robots      *     
