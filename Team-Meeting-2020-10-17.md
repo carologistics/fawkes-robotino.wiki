@@ -12,3 +12,5 @@ Roadmap to November:
      * finish everything we wanted for the event anyway
      * get bots to good starting point for next season
      * play against ourselves in simulation (our bots in the smart factory vs simulated ones)
+     * possible simulation event
+     
