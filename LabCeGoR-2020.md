@@ -6,6 +6,42 @@ Lab course at the KBSG in the winter term 2020/2021, see also [the KBSG website]
 * Nov 25: Simulation Setup
 
 # Setup instructions
+## Setting up your account and VNC
+1. Connect to kirk:
+
+       ssh $USER@kirk.kbsg.rwth-aachen.de
+
+   Your username is the first letter of your first name plus your last name (e.g., `thofmann`). Your password is your immatriculation number.
+2. Change your password:
+
+       passwd
+
+3. Set a VNC password:
+
+       vncpasswd
+
+   VNC passwords are not stored in a safe way. Use a throw-away password!
+
+## SSH key setup for your local machine
+On your local machine:
+1. Generate an SSH key if you don't have one yet:
+
+       ssh-keygen
+
+2. Copy the key onto kirk:
+
+       ssh-copy-id $USER@kirk.kbsg.rwth-aachen.de
+
+## Workspace setup
+On the lab machine:
+1. Create an SSH key and add it to your GitHub account
+1. Get the SSH fingerprint from github.com:
+
+       ssh-keyscan github.com >> ~/.ssh/known_hosts
+
+1. Run ansible:
+
+       ansible-pull -i localhost, -U git@github.com:carologistics/ansible.git -C common/simulation-setup --skip-tags packages,services simulation-setup.yml
 
 # Running the simulation
 1. `$ cd $FAWKES_DIR/bin; ./gazsim.bash -r -k --mongodb -n 1 -a`
@@ -24,3 +60,5 @@ Lab course at the KBSG in the winter term 2020/2021, see also [the KBSG website]
    1. Press Space
    1. Press F3 -> PRODUCTION
 1. The robot(s) should start moving now
+
+# Questions
