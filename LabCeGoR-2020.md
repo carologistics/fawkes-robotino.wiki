@@ -1,8 +1,8 @@
 Lab course at the KBSG in the winter term 2020/2021, see also [the KBSG website](https://kbsg.rwth-aachen.de/teaching/2020-ws/laboratories/labcegor/).
 
 # Meetings
-* Nov 11: Intro Meeting (slides)
-* Nov 18: Goal Reasoning Fundamentals (slides) and CLIPS Executive (slides)
+* Nov 11: Intro Meeting ([slides](labcegor/intro.pdf))
+* Nov 18: Goal Reasoning Fundamentals ([slides](labcegor/clips-exec-fundamentals.pdf)) and CLIPS Executive ([slides](labcegor/clips-exec-implementation.pdf))
 * Nov 25: Simulation Setup
 
 # Setup instructions
