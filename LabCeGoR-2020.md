@@ -2,7 +2,7 @@ Lab course at the KBSG in the winter term 2020/2021, see also [the KBSG website]
 
 # Meetings
 * Nov 11: Intro Meeting ([slides](labcegor/intro.pdf))
-* Nov 18: Goal Reasoning Fundamentals ([slides](labcegor/clips-exec-fundamentals.pdf)) and CLIPS Executive ([slides](labcegor/clips-exec-implementation.pdf))
+* Nov 18: Goal Reasoning Fundamentals ([slides](labcegor/clips-exec-fundamentals.pdf)) and CLIPS Executive Implmentation ([slides](labcegor/clips-exec-implementation.pdf))
 * Nov 25: Simulation Setup
 
 # Setup instructions
