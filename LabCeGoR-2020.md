@@ -44,7 +44,7 @@ On the lab machine:
        ansible-pull -i localhost, -U git@github.com:carologistics/ansible.git -C common/simulation-setup --skip-tags packages,services simulation-setup.yml
 
 ## Machine and Group Assignment
-* Group 1: Robin Kupper, Lukas: agamemnon
+* Group 1: Robin, Lukas: agamemnon
 * Group 2: Chris, Tristan: voyager
 * Group 3: Luis, Anna: pegasus
 * Group 4: Thanh, Vu: yamato
