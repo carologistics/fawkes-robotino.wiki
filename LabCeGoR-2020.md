@@ -50,6 +50,10 @@ On the lab machine:
 * Group 4: Thanh, Vu: yamato
 * Group 5: Matteo, Emre: defiant
 
+Spare machines: enterprise, dallas, venture, stargazer
+
+Please coordinate via Slack if you want to use a spare machine!
+
 # Running the simulation
 1. `$ cd $FAWKES_DIR/bin; ./gazsim.bash -r -k --mongodb -n 1 -a`
     (See `./gazsim.bash -h` for the meaning of the flags)
