@@ -43,6 +43,13 @@ On the lab machine:
 
        ansible-pull -i localhost, -U git@github.com:carologistics/ansible.git -C common/simulation-setup --skip-tags packages,services simulation-setup.yml
 
+## Machine and Group Assignment
+* Group 1: Robin Kupper, Lukas: agamemnon
+* Group 2: Chris, Tristan: voyager
+* Group 3: Luis, Anna: pegasus
+* Group 4: Thanh, Vu: yamato
+* Group 5: Matteo, Emre: defiant
+
 # Running the simulation
 1. `$ cd $FAWKES_DIR/bin; ./gazsim.bash -r -k --mongodb -n 1 -a`
     (See `./gazsim.bash -h` for the meaning of the flags)
