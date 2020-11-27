@@ -72,8 +72,14 @@ Please coordinate via Slack if you want to use a spare machine!
    1. Press F3 -> PRODUCTION
 1. The robot(s) should start moving now
 
-## Debugging
-If the simulation is not working, try the following:
+## Troubleshooting
+
+### Common issues
+
+* If you get an error `FAWKES_DIR is not set` after initial setup, re-start your terminal.
+
+### Re-building simulation code
+If the simulation is not working without a clear error, try the following:
 1. Run:
    
        gazebo
