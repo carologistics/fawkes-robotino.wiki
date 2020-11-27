@@ -72,4 +72,30 @@ Please coordinate via Slack if you want to use a spare machine!
    1. Press F3 -> PRODUCTION
 1. The robot(s) should start moving now
 
+## Debugging
+If the simulation is not working, try the following:
+1. Run:
+   
+       gazebo
+
+   If Gazebo *does not* show up, reach out on Slack, something is broken.
+2. Otherwise, run
+
+       gazebo $GAZEBO_WORLD_PATH
+
+   If this works, continue with the next step. If not:
+
+       ccache -C; cd ~/gazebo-rcll; make clean all -j4
+
+   If this fails to build because it runs OOM, turn down the number of jobs, e.g., with `-j2`. Then, try again:
+
+       gazebo $GAZEBO_WORLD_PATH
+
+   If this is still not working, reach out on Slack.
+3. Run the full simulation (see above). If this still fails, run:
+
+       cd $FAWKES_DIR; make clean all -j`nproc`
+
+   If this is still not working, reach out on Slack.
+
 # Questions
