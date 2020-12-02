@@ -55,6 +55,8 @@ Spare machines: enterprise, dallas, venture, stargazer
 Please coordinate via Slack if you want to use a spare machine!
 
 # Running the simulation
+
+## Distributed Agent
 1. `$ cd $FAWKES_DIR/bin; ./gazsim.bash -r -k --mongodb -n 1 -a`
     (See `./gazsim.bash -h` for the meaning of the flags)
 1. In the newly spawned gnome-terminal, you will find the following tabs:
@@ -72,6 +74,15 @@ Please coordinate via Slack if you want to use a spare machine!
    1. Press F3 -> PRODUCTION
 1. The robot(s) should start moving now
 
+## Central Agent
+1. Run ansible again to fetch the latest changes. You also need to run a clean build:
+
+       ansible-pull -i localhost, -U git@github.com:carologistics/ansible.git -C common/simulation-setup --skip-tags packages,services -e '{ clean_build: true}'  simulation-setup.yml
+
+   You only need to do this once.
+2. Run the simulation as above, but with an adapted command:
+
+       ./gazsim.bash -x start -k -r -n 1 --mongodb --central-agent m-central-clips-exec -m gazsim-meta-skiller
 ## Troubleshooting
 
 ### Common issues
