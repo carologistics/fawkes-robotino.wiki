@@ -5,6 +5,15 @@ Lab course at the KBSG in the winter term 2020/2021, see also [the KBSG website]
 * Nov 18: Goal Reasoning Fundamentals ([slides](labcegor/clips-exec-fundamentals.pdf)) and CLIPS Executive Implmentation ([slides](labcegor/clips-exec-implementation.pdf))
 * Nov 25: Simulation Setup
 
+# Tasks
+
+## Task 1
+
+* Visit all machines (input and output)
+* Start with a single robot
+* Extend to multiple robots
+* Optimize the robot paths
+
 # Setup instructions
 ## Setting up your account and VNC
 1. Connect to kirk:
