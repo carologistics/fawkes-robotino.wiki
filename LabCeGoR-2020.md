@@ -125,3 +125,16 @@ If the simulation is not working without a clear error, try the following:
    If this is still not working, reach out on Slack.
 
 # Questions
+
+Q: How do I create a goal tree?
+
+A: You can use the functions [`goal-tree-assert-run-one`, `goal-tree-assert-run-all`, ...](https://github.com/fawkesrobotics/fawkes/blob/master/src/plugins/clips-executive/clips/goal-tree.clp) to create a goal tree. [Here's an example how to use them](https://github.com/carologistics/fawkes-robotino/blob/bd1dbaa820aaf05dc39f46cd06853441916929bc/src/clips-specs/rcll/goal-reasoner.clp#L171-L182).
+
+
+***
+
+Q: How can I debug the goal reasoner? Where can I see the current goals?
+
+A: Two options:
+1. Look in the web interface at [http://localhost:8091/clips-executive](http://localhost:8091/clips-executive).
+2. Look in the debug log in `$FAWKES_DIR/bin/debug_11.log`.
