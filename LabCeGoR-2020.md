@@ -139,6 +139,20 @@ If the simulation is not working without a clear error, try the following:
 
    If this is still not working, reach out on Slack.
 
+## CI tests
+
+We have a CI pipeline that builds and tests every push to every branch (see [Fawkes Core](https://buildkite.com/fawkesrobotics/fawkes-build/builds?branch=master) for a public example). In order to use it, you will need to create an account on buildkite.com and send our account name to Till. After that, you should be able to see the [Fawkes Robotino Builds](https://buildkite.com/fawkesrobotics/fawkes-robotino-build).
+
+To add your own integration tests:
+1. Have a look at [`rcll-central/cx-simtest.clp`](https://github.com/carologistics/fawkes-robotino/blob/common/labcegor/src/clips-specs/rcll-central/simtest.clp). It currently runs a simple test that checks whether you can enter the field. You can extend it with your own test cases.
+2. Run your tests locally by running [`tests.d/cx-central-simtest.bash`](https://github.com/carologistics/fawkes-robotino/blob/common/labcegor/tests.d/cx-central-simtest.bash). This starts a tmux session and runs the tests.
+   * You can attach to the tmux session with `tmux attach`. Have a look at the manpage for more information on tmux.
+   * The log files will occur in `tests.out.d/cx-central-simtest`
+
+When you push your branch, buildkite will pick up your changes and build the updated branch. Note that
+* buildkite also runs a number of linters and builds the project from scratch. If anything fails before, it will not run the integration test.
+* Integration tests are run as part of the Fawkes build step.
+
 # Questions
 
 Q: How do I create a goal tree?
