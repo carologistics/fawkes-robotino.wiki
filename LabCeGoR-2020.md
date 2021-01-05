@@ -14,6 +14,21 @@ Lab course at the KBSG in the winter term 2020/2021, see also [the KBSG website]
 * Extend to multiple robots
 * Optimize the robot paths
 
+## Task 2
+
+Goal: Run a full RCLL production and maximize the score.
+
+Hints:
+* Start with a C0 production. Have another look at the [intro slides](labcegor/intro.pdf) for a detailed description of the necessary steps.
+* Look at the [existing distributed agent](https://github.com/carologistics/fawkes-robotino/tree/master/src/clips-specs/rcll) to get an idea of the necessary goals and their plans.
+* If you have trouble with a C0 production with all three robots, start with a single robot, then extend to two robots.
+* Continue with C1, C2, C3.
+* Come up with a good overall production strategy to maximize performance. Possibly relevant questions:
+  * Which orders should be pursued, and when?
+  * How to split up the production of a complex product into sub-goals?
+  * How to decide which robot pursues which goal?
+* You should be able to play both as Cyan and Magenta.
+
 # Setup instructions
 ## Setting up your account and VNC
 1. Connect to kirk:
