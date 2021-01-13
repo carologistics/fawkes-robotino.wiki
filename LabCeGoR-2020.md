@@ -139,9 +139,26 @@ If the simulation is not working without a clear error, try the following:
 
    If this is still not working, reach out on Slack.
 
+## Skiller simulator
+There are two options to simulate the agent:
+* Gazebo simulation with a full physical simulation of the robot.
+  * All components that would be used on a real robot are also used in the Gazebo simulation
+  * Allows to see what exactly is going on, as the robots actually drive around
+  * Also the MPS machines are fully simulated
+* Skiller simulation, where most components are mocked away.
+  * Only the CLIPS Executive actually runs
+  * Faster and less compute-intensive than Gazebo simulation
+  * Skills are simulated by blocking for a fixed amount of time; a skill always succeeds
+  * No visualization, as no robot actually moves
+  * To see what's going on: Use webview, refbox, log files
+
+To use the skiller simulation, run
+
+    ./gazsim.bash -x start -k -r -n 1 --mongodb --central-agent m-central-clips-exec -m m-skill-sim
+
 ## CI tests
 
-We have a CI pipeline that builds and tests every push to every branch (see [Fawkes Core](https://buildkite.com/fawkesrobotics/fawkes-build/builds?branch=master) for a public example). In order to use it, you will need to create an account on buildkite.com and send our account name to Till. After that, you should be able to see the [Fawkes Robotino Builds](https://buildkite.com/fawkesrobotics/fawkes-robotino-build).
+We have a CI pipeline that builds and tests every push to every branch (see [Fawkes Core](https://buildkite.com/fawkesrobotics/fawkes-build/builds?branch=master) for a public example). In order to use it, you will need to log in on buildkite.com with your GitHub credentials. After that, you should be able to see the [Fawkes Robotino Builds](https://buildkite.com/fawkesrobotics/fawkes-robotino-build).
 
 To add your own integration tests:
 1. Have a look at [`rcll-central/cx-simtest.clp`](https://github.com/carologistics/fawkes-robotino/blob/common/labcegor/src/clips-specs/rcll-central/simtest.clp). It currently runs a simple test that checks whether you can enter the field. You can extend it with your own test cases.
@@ -152,6 +169,7 @@ To add your own integration tests:
 When you push your branch, buildkite will pick up your changes and build the updated branch. Note that
 * buildkite also runs a number of linters and builds the project from scratch. If anything fails before, it will not run the integration test.
 * Integration tests are run as part of the Fawkes build step.
+* The integration tests use the skiller simulation.
 
 # Questions
 
