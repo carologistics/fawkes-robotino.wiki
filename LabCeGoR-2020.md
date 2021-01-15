@@ -154,7 +154,7 @@ There are two options to simulate the agent:
 
 To use the skiller simulation, run
 
-    ./gazsim.bash -x start -k -r -n 1 --mongodb --central-agent m-central-clips-exec -m m-skill-sim
+    ./gazsim.bash -x start -o -k -r -n 1 --mongodb --central-agent m-central-clips-exec -m m-skill-sim
 
 ## CI tests
 
