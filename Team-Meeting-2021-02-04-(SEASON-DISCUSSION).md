@@ -21,3 +21,4 @@ RCLL 2021:
 * Mock Up League:
   * half field (like our initial setup at AGVR)
 * Hackathon instead of GO
+* Setup Day for Newbies
