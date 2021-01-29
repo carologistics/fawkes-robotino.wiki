@@ -1,6 +1,6 @@
 Venue: Online
 
-Date: Sunday, XX.02.2020 16:00
+Date: Sunday, 04.02.2020 12:00
 
 Participants: 
 
@@ -16,6 +16,8 @@ RCLL 2021:
   * Pick and Place
   * C(X) Production
   * Markerless Recognition
+  * (optional) joint exploration and production
+  * (optional) planning on given set of actions
 * Mock Up League:
-  * Full field or half (like our initial setup at AGVR)
-  * Webshop (TBD)
+  * half field (like our initial setup at AGVR)
+* Hackathon instead of GO
