@@ -4,6 +4,7 @@ Date: Sunday, 04.02.2020 12:00
 
 Participants: 
 
+1. New team members
 1. RCLL 2021:
   * Virtual League:
     * Competition will be streamed live (we will do it from the FH facilities if possible)
