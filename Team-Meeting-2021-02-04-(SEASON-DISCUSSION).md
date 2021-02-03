@@ -1,4 +1,4 @@
-Venue: Online
+Venue: [Zoom](https://us02web.zoom.us/j/83661720532?pwd=K2tMUUxhNWlqU3IwTmF6aTZXUnhUQT09)
 
 Date: Sunday, 04.02.2020 12:00
 
