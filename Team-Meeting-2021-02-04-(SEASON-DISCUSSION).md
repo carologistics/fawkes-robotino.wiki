@@ -16,7 +16,7 @@ RCLL 2021:
   * Pick and Place
   * C(X) Production
   * Markerless Recognition
-  * (optional) joint exploration and production
+  * (optional) joined exploration and production
   * (optional) planning on given set of actions
 * Mock Up League:
   * half field (like our initial setup at AGVR)
