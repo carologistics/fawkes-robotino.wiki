@@ -20,5 +20,5 @@ Participants:
      * (optional) planning on given set of actions
    * Mock Up League:
      * half field (like our initial setup at AGVR)
-2. Hackathon instead of GO
+3. Hackathon instead of GO
 3. Setup Day for Newbies
