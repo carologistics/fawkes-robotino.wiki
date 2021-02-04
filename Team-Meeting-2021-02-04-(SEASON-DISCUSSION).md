@@ -12,6 +12,7 @@ Tarik, Shantanu, Sebastian, Till, Daniel, Matteo, Anna, David, Sonja, Robin, Luk
     * smaller Challenges
     * Mock Up League (scored individually)
     * random fields, random specific tasks
+    * Probably scheduled around end of June (regular RoboCup schedule)
   * Challenges:
      * on 5x5 meter field
      * Navigation
@@ -20,7 +21,7 @@ Tarik, Shantanu, Sebastian, Till, Daniel, Matteo, Anna, David, Sonja, Robin, Luk
      * Markerless Recognition
      * (optional) joined exploration and production
      * (optional) planning on given set of actions (based on RefBox simulation that is future work)
-     * Details in the rulebook repository in branch common/challenges
+     * Details in the rulebook repository in branch [common/challenges](https://github.com/robocup-logistics/rcll-rulebook/tree/common/challenges)
   * Mock Up League:
      * half field (like our initial setup at AGVR)
      * regular game rules apply
