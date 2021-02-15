@@ -4,6 +4,8 @@ Date:
 
 Participants: 
 
+0. Quick overview of setup (known issues, possible fixes)
+
 1. Expert Groups:
   * Agent
   * Navigation
