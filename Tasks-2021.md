@@ -1,8 +1,8 @@
-Venue: 
+Venue: Online
 
-Date: 
+Date: 18.02.2021 12:00 PM
 
-Participants: 
+Participants: TBD
 
 0. Quick overview of setup (known issues, possible fixes)
 
