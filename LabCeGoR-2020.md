@@ -71,10 +71,9 @@ On the lab machine:
 * Group 1: Robin, Lukas: agamemnon
 * Group 2: Chris, Tristan: voyager
 * Group 3: Luis, Anna: pegasus
-* Group 4: Thanh, Vu: yamato
 * Group 5: Matteo, Emre: defiant
 
-Spare machines: enterprise, dallas, venture, stargazer
+Spare machines: venture, yamato, california, cerritos, enterprise, stargazer, dallas (in order best -> worst performance)
 
 Please coordinate via Slack if you want to use a spare machine!
 
