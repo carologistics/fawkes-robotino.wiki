@@ -151,9 +151,11 @@ There are two options to simulate the agent:
   * No visualization, as no robot actually moves
   * To see what's going on: Use webview, refbox, log files
 
-To use the skiller simulation, run
+To use the skiller simulation, you need to switch the refbox to the latest `master` branch (and rebuild). Then, run
 
     ./gazsim.bash -x start -o -k -r -n 1 --mongodb --central-agent m-central-clips-exec -m m-skill-sim
+
+Note that if you switch back to gazebo, you need to check out `common/pre-opcua-refbox-f33` again.
 
 ## CI tests
 
