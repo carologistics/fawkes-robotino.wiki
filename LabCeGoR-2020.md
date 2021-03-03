@@ -193,10 +193,12 @@ Q: How can I reduce the spam in the robot11 log?
 
 A: There are 3 main sources of spam: root selection (1), looptime warnings (2) and syncpoint warnings (3) and they can be handled as follows. 
 (1) This can be changed in the goal reasoner [Commit](https://github.com/carologistics/fawkes-robotino/commit/60e2009244a74cbbb6e843a6179ac544c7d4e066).
+
 (2) This can be changed in the config file [Commit](https://github.com/carologistics/fawkes-robotino/commit/e3c6395c7acd4970e2961bb2bc3a79a22192bf69)
+
 (3) This change is a bit more hacky. You can comment out the the prints in the fawkes code in: `fawkes-robotino/fawkes/src/libs/syncpoint/syncpoint.cpp` by commenting out the prints like this: 
-```
-void
+
+```void
 SyncPoint::handle_default(string component, WakeupType type)
 {
     /*
