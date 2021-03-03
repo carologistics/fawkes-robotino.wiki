@@ -186,3 +186,47 @@ Q: How can I debug the goal reasoner? Where can I see the current goals?
 A: Two options:
 1. Look in the web interface at [http://localhost:8091/clips-executive](http://localhost:8091/clips-executive).
 2. Look in the debug log in `$FAWKES_DIR/bin/debug_11.log`.
+
+***
+
+Q: How can I reduce the spam in the robot11 log?
+
+A: There are 3 main sources of spam: root selection (1), looptime warnings (2) and syncpoint warnings (3) and they can be handled as follows. 
+(1) This can be changed in the goal reasoner [Commit] (https://github.com/carologistics/fawkes-robotino/commit/60e2009244a74cbbb6e843a6179ac544c7d4e066).
+(2) This can be changed in the config file [Commit] (https://github.com/carologistics/fawkes-robotino/commit/e3c6395c7acd4970e2961bb2bc3a79a22192bf69)
+(3) This change is a bit more hacky. You can comment out the the prints in the fawkes code in: `fawkes-robotino/fawkes/src/libs/syncpoint/syncpoint.cpp` by commenting out the prints like this: 
+`void
+SyncPoint::handle_default(string component, WakeupType type)
+{
+    /*
+    logger_->log_warn(component.c_str(),
+                      "Thread time limit exceeded while waiting for syncpoint '%s'. "
+                      "Time limit: %f sec.",
+                      get_identifier().c_str(),
+                      max_waittime_sec_ + static_cast<float>(max_waittime_nsec_) / 1000000000.f);
+    */
+    bad_components_.insert(pending_emitters_.begin(), pending_emitters_.end());
+    if (!bad_components_.empty()) {
+        stringstream message;
+        for (set<string>::const_iterator it = bad_components_.begin(); it != bad_components_.end();
+             it++) {
+            message << " " << *it;
+            const auto &last_call =
+              std::find_if(emit_calls_.rbegin(), emit_calls_.rend(), [&](const SyncPointCall &call) {
+                  return call.get_caller() == *it;
+              });
+            if (last_call != emit_calls_.rend()) {
+                message << " (" << Time().in_sec() - last_call->get_call_time().in_sec() << "s)";
+            }
+        }
+        /*
+        logger_->log_warn(component.c_str(), "bad components:%s", message.str().c_str());
+        */
+    } else if (type == SyncPoint::WAIT_FOR_ALL) {
+        throw Exception("SyncPoints: component %s defaulted, "
+                        "but there is no pending emitter. This is probably a bug.",
+                        component.c_str());
+    }
+    watchers_wait_for_all_.erase(component);
+    watchers_wait_for_one_.erase(component);
+}`
