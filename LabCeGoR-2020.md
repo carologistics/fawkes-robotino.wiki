@@ -197,7 +197,7 @@ A: There are 3 main sources of spam: root selection (1), looptime warnings (2) a
 
 (2) This can be changed in the config file [Commit](https://github.com/carologistics/fawkes-robotino/commit/e3c6395c7acd4970e2961bb2bc3a79a22192bf69)
 
-(3) This change is a bit more hacky. You can comment out the the prints in the fawkes code in: `fawkes-robotino/fawkes/src/libs/syncpoint/syncpoint.cpp` by commenting out the prints like this: 
+(3) This change is a bit more hacky. You can comment out the the prints in the fawkes code in: `fawkes-robotino/fawkes/src/libs/syncpoint/syncpoint.cpp` by commenting out both `log_warns` like this (requies rebuilding of fawkes afterwards): 
 
 ```void
 SyncPoint::handle_default(string component, WakeupType type)
