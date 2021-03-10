@@ -29,6 +29,17 @@ Hints:
   * How to decide which robot pursues which goal?
 * You should be able to play both as Cyan and Magenta.
 
+## Final report
+
+The final report should be a concise description of your approach (max 2 pages + figures). In particular, it should describe:
+* The goal tree that you use, including design decisions why you chose this tree
+* The simple (leaf) goals, in comparison to the baseline (e.g., if you split goals differently, why did you do so?)
+* How you coordinate the three robots with the centralized agent
+* Advantages and disadvantages of your approach compared to alternative central agents that you have considered and the baseline (the distributed agent)
+* Main challenges and issues that you have faced
+
+For figures, it is totally fine to take screenshots from the webview, but you may also create your own.
+
 # Setup instructions
 ## Setting up your account and VNC
 1. Connect to kirk:
