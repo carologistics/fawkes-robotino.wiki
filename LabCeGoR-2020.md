@@ -31,7 +31,7 @@ Hints:
 
 ## Final report
 
-The final report should be a concise description of your approach (max 2 pages + figures). In particular, it should describe:
+The final report should be a concise description of your approach. In particular, it should describe:
 * The goal tree that you use, including design decisions why you chose this tree
 * The simple (leaf) goals, in comparison to the baseline (e.g., if you split goals differently, why did you do so?)
 * Your changes to the PDDL domain
