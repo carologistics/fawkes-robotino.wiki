@@ -41,6 +41,8 @@ The final report should be a concise description of your approach. In particular
 
 For figures, it is totally fine to take screenshots from the webview, but you may also create your own.
 
+There is no lower limit, it is totally fine if you can describe your approach on one page. A longer report is also good, as long it stays concise and conveys the main ideas properly.
+
 # Setup instructions
 ## Setting up your account and VNC
 1. Connect to kirk:
