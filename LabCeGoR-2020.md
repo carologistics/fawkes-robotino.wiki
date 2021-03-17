@@ -192,18 +192,19 @@ In the refbox config you will find several new options:
     # store game report under a name for later reference
     store-to-report: ""
 ```
-in order to use those features you need to enable mongodb (by setting the respective config value to true). What then happens is the following:
+in order to use those features you need to enable mongodb (by setting the respective config value to `true`). What then happens is the following:
 Whenever you start a game a game report is written to a database which contains all information of the game (including stuff that happens during the game such as points, machine status changes etc). You may specify a name for the report for future reference (option `store-to-report`).
 You can also use the content of an existing report (`load-from-report`) in order to load specific data into your current game by setting the respective `random-<foo>` to `false`, where `<foo>` may be one of the following:
 * field: position of machines
 * machine-setup: assignment of rings and downtimes to machines and the assignment of payment to ring colors
 * orders: everything related to orders, quantity requested, delivery window etc
 * storage: assignment of pre-stored workpieces to the storage station (not relevant for this lab as we do not have that feature)
+
 The feature `restore-gamestate` can be ignored as well.
 If you leave the report names empty, you will simply load the latest saved game-report (independent from the name it has).
 If you have multiple game-reports with the same name in your database you will always load the data from the latest one.
 
-You can use the mongo shell to modify your stored game reports. E.g., to whipe all reports:
+You can use the mongo shell to modify your stored game reports, e.g., to whipe all reports:
 ```
 mongo
 > use rcll
