@@ -171,6 +171,46 @@ To use the skiller simulation, you need to switch the refbox to the latest `mast
 
 Note that if you switch back to gazebo, you need to check out `common/pre-opcua-refbox-f33` again.
 
+## Reproducable Games
+
+Check out the follwing branch in the refbox: `tviehmann/game-report-pre-opcua-cxx` and build it.
+In the refbox config you will find several new options:
+```
+    # set to true to generate a random field at startup                         
+    # disabling randomization requires mongodb to be enabled as the game        
+    # parameters are loaded from a mongodb game report in this case             
+    random-field: true
+    random-machine-setup: true 
+    random-orders: true
+    random-storage: true
+    restore-gamestate:
+      enable: false
+      phase: PRODUCTION
+    # load data from latest game report with a given name
+    # leave empty to always load from latest stored report
+    load-from-report: ""
+    # store game report under a name for later reference
+    store-to-report: ""
+```
+in order to use those features you need to enable mongodb (by setting the respective config value to true). What then happens is the following:
+Whenever you start a game a game report is written to a database which contains all information of the game (including stuff that happens during the game such as points, machine status changes etc). You may specify a name for the report for future reference (option `store-to-report`).
+You can also use the content of an existing report (`load-from-report`) in order to load specific data into your current game by setting the respective `random-<foo>` to `false`, where `<foo>` may be one of the following:
+* field: position of machines
+* machine-setup: assignment of rings and downtimes to machines and the assignment of payment to ring colors
+* orders: everything related to orders, quantity requested, delivery window etc
+* storage: assignment of pre-stored workpieces to the storage station (not relevant for this lab as we do not have that feature)
+The feature `restore-gamestate` can be ignored as well.
+If you leave the report names empty, you will simply load the latest saved game-report (independent from the name it has).
+If you have multiple game-reports with the same name in your database you will always load the data from the latest one.
+
+You can use the mongo shell to modify your stored game reports. E.g., to whipe all reports:
+```
+mongo
+> use rcll
+> db.game_report.drop()
+> exit
+```
+
 ## CI tests
 
 We have a CI pipeline that builds and tests every push to every branch (see [Fawkes Core](https://buildkite.com/fawkesrobotics/fawkes-build/builds?branch=master) for a public example). In order to use it, you will need to log in on buildkite.com with your GitHub credentials. After that, you should be able to see the [Fawkes Robotino Builds](https://buildkite.com/fawkesrobotics/fawkes-robotino-build).
