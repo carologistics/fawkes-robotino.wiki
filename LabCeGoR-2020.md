@@ -171,7 +171,7 @@ To use the skiller simulation, you need to switch the refbox to the latest `mast
 
 Note that if you switch back to gazebo, you need to check out `common/pre-opcua-refbox-f33` again.
 
-## Reproducable Games
+## Reproducible Games
 
 Check out the follwing branch in the refbox: `tviehmann/game-report-pre-opcua-cxx` and build it.
 In the refbox config you will find several new options:
