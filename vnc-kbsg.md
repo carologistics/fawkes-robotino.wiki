@@ -1,0 +1,94 @@
+# VNC Account Setup on KBSG Workstations
+
+This document describes how you can set up your KBSG account such that you can work on a workstation remotely via VNC.
+
+## KBSG Account Setup
+If you don't have a KBSG account yet, please contact [admin@kbsg.rwth-aachen.de](mailto:admin@kbsg.rwth-aachen.de).
+We will create an account for you that allows you to access all KBSG workstations. All workstations use an NFS mount for `/home`, therefore, you can switch between workstations seamlessly. 
+
+## SSH Bootstrapping
+
+This is only necessary if
+
+1. You cannot get physical access to a KBSG workstation (e.g., due to a lockdown).
+2. You don't have SSH access with key authentication yet.
+
+To bootstrap SSH key authentication:
+1. Send an email to [admin@kbsg.rwth-aachen.de](mailto:admin@kbsg.rwth-aachen.de) so we can enable password login
+1. Connect to kirk:
+
+       ssh $USER@kirk.kbsg.rwth-aachen.de
+
+   Your username is the first letter of your first name plus your last name (e.g., `thofmann`). You will get your password during account creation (see above).
+
+1. Change your password:
+
+       passwd
+
+1. On your local machine, generate an SSH key if you do not have one yet:
+
+       ssh-keygen
+
+1. Copy the key onto kirk:
+
+       ssh-copy-id $USER@kirk.kbsg.rwth-aachen.de
+
+1. Verify that you can connect to kirk without typing your password.
+
+1. Send an email to [admin@kbsg.rwth-aachen.de](mailto:admin@kbsg.rwth-aachen.de) and let us know that you are done.
+
+
+## SSH Configuration
+
+### SSH User
+* To overwrite the username (e.g., if your local username does not match your KBSG username), add the following snippet to `~/.ssh/config`:
+
+      Host *.kbsg.rwth-aachen.de
+        User $USER
+
+  where `$USER` is your KBSG username, e.g., `thofmann`.
+
+### Tunneling
+
+The machine `kirk.kbsg.rwth-aachen.de` is the only one that is accessible from the public. If you want to connect to a different machine, you need to connect to kirk and then connect to your target machine.
+
+You can also configure [SSH ProxyJumping](https://en.wikibooks.org/wiki/OpenSSH/Cookbook/Proxies_and_Jump_Hosts) so you don't need to do this manually every time.
+
+* For a one-shot proxy connection, use `-J`, e.g.,
+
+      $ ssh -J kirk.kbsg.rwth-aachen.de stargazer.kbsg.rwth-aachen.de
+
+  to connect to `stargazer` via the proxy `kirk`.
+
+* To configure proxy jumping permanently, add the following snippet to `~/.ssh/config`:
+
+      Host *.kbsg.rwth-aachen.de !kirk.kbsg.rwth-aachen.de
+        ProxyJump kirk.kbsg.rwth-aachen.de
+
+## Connect via VNC
+
+### Setup
+1. Let [us](mailto:admin@kbsg.rwth-aachen.de) know that you need VNC access. We will assign you to a primary workstation that you can work on and enable VNC for you.
+
+   _Admin: Add user to ansible playbook `vnc.yaml`._
+
+
+1. Set a VNC password. Connect to your workstation and run:
+
+       $ vncpasswd
+
+   VNC passwords are not stored in a safe way. Use a throw-away password!
+
+
+### Connect to the workstation
+Whenever you want to connect to a workstation, do the following:
+
+1. On the workstation, run `startvnc.bash`.
+
+   Tip: You can also directly do this via SSH. On your local machine, run:
+
+       $ ssh $workstation.kbsg.rwth-aachen.de startvnc.bash
+
+   where `$workstation` is the machine that you want to connect to.
+
+1. The script tells you the command that you need to run to connect to the workstation.
