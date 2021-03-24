@@ -43,6 +43,11 @@ For figures, it is totally fine to take screenshots from the webview, but you ma
 
 There is no lower limit, it is totally fine if you can describe your approach on one page. A longer report is also good, as long it stays concise and conveys the main ideas properly.
 
+### Final Submission
+
+1. Please push your submission to a branch `labcegor$i/final`, where `$i` is your group number
+1. Please send your report to Tarik and Till, CCed all team members
+
 # Setup instructions
 ## Setting up your account and VNC
 1. Connect to kirk:
