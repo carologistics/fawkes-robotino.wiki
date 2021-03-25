@@ -97,7 +97,13 @@ Whenever you want to connect to a workstation, do the following:
 
 To use VNC on Windows, you need to do the following:
 
-1. Set up SSH tunnelling
-1. Use TightVNC and connect to `localhost:5900`
-   * Go to Options -> Scale and select "Auto"
-1. Set the screen resolution within the VNC session to your native screen resolution
+1. Start the VNC server on the remote, as described [above](https://github.com/carologistics/fawkes-robotino/wiki/KBSG-VNC/_edit#connect-to-the-workstation)
+1. Set up SSH tunneling, e.g., with [PuTTY](https://blog.devolutions.net/2017/4/how-to-configure-an-ssh-tunnel-on-putty).
+   * Set `kirk.kbsg.rwth-aachen.de` as Host Name
+   * Configure a tunnel from local port `5900` to the remote host and port that you want to connect to, e.g., host `venture` and port `7005`. The output of `startvnc.bash` will tell you which port to use.
+1. Use a VNC client to connect to `localhost:5900`:
+   * With TightVNC:
+     * Go to Options -> Scale and select "Auto" to get full screen resolution
+   * With TigerVNC:
+     * Go to Options -> screen and select "Resize remote session to the local window" and "Full-screen mode" 
+1. If necessary, set the screen resolution within the VNC session to your native screen resolution
