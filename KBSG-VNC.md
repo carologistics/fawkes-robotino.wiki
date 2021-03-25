@@ -92,3 +92,12 @@ Whenever you want to connect to a workstation, do the following:
    where `$workstation` is the machine that you want to connect to.
 
 1. The script tells you the command that you need to run to connect to the workstation.
+
+### VNC on Windows
+
+To use VNC on Windows, you need to do the following:
+
+1. Set up SSH tunnelling
+1. Use TightVNC and connect to `localhost:5900`
+   * Go to Options -> Scale and select "Auto"
+1. Set the screen resolution within the VNC session to your native screen resolution
