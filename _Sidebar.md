@@ -1,5 +1,5 @@
 * [[ Home ]]
-* [[Protocols](Protocol)
+* [Protocols](Protocol)
 * [[ Current-Merge-List  ]]
 * [[ KBSG-VNC  ]]
 * [[ Expert-Talk-Slides  ]]
