@@ -12,6 +12,7 @@ Multiple components:
 #### Clearing CS output
 
 Run-one goal, either "already-cleared" goal or discard. "already-cleared" goal depends on any goal that might utilize the cap carrier
+If a discard goal is executable along with a better alternative (a fill rs goal in another tree), then that alternative needs a priority increase
 
 #### Stealing caps/ring payments:
 
@@ -22,6 +23,8 @@ example: Mount cap and buffer cap interactions
   - if dependency in own subtree -> no action required
   - if dependency in other subtree -> swap dependency source (buffer cap) from other subtree with the one from the own subtree
      does it make sense to combine buffer + instruct goals under one parent?
+     swap mechanic: a mount cap/ring goal is executable, but its siblings are still formulated
+                    -> swap those formulated siblings with the ones of the least recently started ones in other subtrees (where the subtree is not already completed)
 
 
 #### Updated Behavior:
