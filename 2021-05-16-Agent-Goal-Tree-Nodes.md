@@ -17,10 +17,10 @@ Run-one goal, either "already-cleared" goal or discard. "already-cleared" goal d
 
 example: Mount cap and buffer cap interactions
 
-Mount cap generally depends on buffer goals with appropriate params (independent from the subtree those buffer goals are located in)
-Mount cap may be selected utilizing a dependency
-  if dependency in own subtree -> no action required
-  if dependency in other subtree -> swap dependency source (buffer cap) from other subtree with the one from the own subtree
+- Mount cap generally depends on buffer goals with appropriate params (independent from the subtree those buffer goals are located in)
+- Mount cap may be selected utilizing a dependency
+  - if dependency in own subtree -> no action required
+  - if dependency in other subtree -> swap dependency source (buffer cap) from other subtree with the one from the own subtree
      does it make sense to combine buffer + instruct goals under one parent?
 
 
