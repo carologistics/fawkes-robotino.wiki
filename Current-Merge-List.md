@@ -1,4 +1,21 @@
 # fawkes
+## 2021 merge list for `common/current`
+branches to merge fawkes-robotino:
+```
+neltester/yolo_opencv
+```
+
+branches to merge fawkes:
+``` 
+neltester/cvmatadapter
+neltester/realsense2_save_image
+```
+merged fawkes-robotino:
+``
+
+merged fawkes:
+``
+## RCLL 2019 merge list
 ## New branches
 put branches you want merged here!
 ```
