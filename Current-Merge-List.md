@@ -7,7 +7,7 @@ branches to merge fawkes-robotino:
 
 branches to merge fawkes:
 ``` 
-neltester/cvmatadapter
+
 
 ```
 merged fawkes-robotino:
@@ -18,6 +18,7 @@ neltester/yolo_opencv
 merged fawkes:
 ```
 neltester/realsense2_save_image
+neltester/cvmatadapter
 ```
 ## RCLL 2019 merge list
 ## New branches
