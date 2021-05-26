@@ -2,7 +2,7 @@
 ## 2021 merge list for `common/current`
 branches to merge fawkes-robotino:
 ```
-neltester/yolo_opencv
+
 ```
 
 branches to merge fawkes:
@@ -11,7 +11,9 @@ neltester/cvmatadapter
 neltester/realsense2_save_image
 ```
 merged fawkes-robotino:
-``
+```
+neltester/yolo_opencv
+```
 
 merged fawkes:
 ``
