@@ -1,6 +1,17 @@
 Goal Selection of central goal tree:                                            
 
+#### Stealing goals
+
+Do not pursue for now, maybe this is not needed at all or there are alternatives.
+One alternative would be "already-executed" sibling goals that are executable if the resources are supplied in other sub-tree.
+Then, there is no "stealing" but just a simple reformulation procedure of the finished goal.
+
 #### Priorities
+
+Update: keep it simple for now
+ - order-specific priority for each sub-tree
+ - in goal-meta fact
+ - add different kind of priorities if we observe inefficiencies
 
 Multiple components:
  - order-specific priority (order points, time estimates etc)
