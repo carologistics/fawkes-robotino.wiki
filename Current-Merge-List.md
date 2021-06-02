@@ -19,6 +19,7 @@ merged fawkes:
 ```
 neltester/realsense2_save_image
 neltester/cvmatadapter
+thofmann/skillgui-fix-uuid-handling
 ```
 ## RCLL 2019 merge list
 ## New branches
