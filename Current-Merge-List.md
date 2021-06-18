@@ -2,7 +2,7 @@
 ## 2021 merge list for `common/current`
 branches to merge fawkes-robotino:
 ```
-
+dbosen/new_gripper_endstop
 ```
 
 branches to merge fawkes:
