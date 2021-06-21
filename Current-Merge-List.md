@@ -3,6 +3,8 @@
 branches to merge fawkes-robotino:
 ```
 dbosen/new_gripper_endstop
+dbosen/gripper_close_slowdown
+dbosen/tweak_a_toggle_steps
 ```
 
 branches to merge fawkes:
