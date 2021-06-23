@@ -16,6 +16,7 @@ neltester/yolo_opencv
 neltester/tag_vision_no_opencv_capi
 dbosen/new_gripper_endstop
 dbosen/gripper_close_slowdown
+dbosen/no_reset
 dbosen/tweak_a_toggle_steps
 ```
 
