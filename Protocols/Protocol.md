@@ -1,6 +1,7 @@
 Here you can find the transcripts of meetings.
 
 ### 2021
+* [[ 2021 07 01 DEBRIEF 2021 ]]
 * [[ 2021-05-16-Agent-Goal-Tree-Nodes ]]
 * [[ 2021-05-06-Agent-Roadmap ]]
 * [[ 2021-04-29-Team-Day ]]
