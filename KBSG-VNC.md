@@ -103,12 +103,11 @@ function vnc () {
   ssh $1 startvnc.bash
   vncviewer -via kirk.kbsg.rwth-aachen.de $1:${2-1105}
 }
-
 ```
 where you need to replace `1105` by your respective VNC display (which is in the output of `startvnc.bash`).
 After that, just run
 ```
-vnc yamato.kbsg.rwth-aachen.de
+$ vnc yamato.kbsg.rwth-aachen.de
 ```
 to boot yamato, wait for the boot to complete, start VNC and connect to it. 
 
