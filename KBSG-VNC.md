@@ -93,6 +93,25 @@ Whenever you want to connect to a workstation, do the following:
 
 1. The script tells you the command that you need to run to connect to the workstation.
 
+#### bash alias
+With the following function in your `~/.bashrc`, you can connect with a single command:
+```
+function vnc () {
+  ssh kirk.kbsg.rwth-aachen.de wakemachine $1
+  ping -q -c 1 $1
+  while [ $? -ne 0 ] ; do ping -q -c 1 $1; done
+  ssh $1 startvnc.bash
+  vncviewer -via kirk.kbsg.rwth-aachen.de $1:${2-1105}
+}
+
+```
+where you need to replace `1105` by your respective VNC display (which is in the output of `startvnc.bash`).
+After that, just run
+```
+vnc yamato.kbsg.rwth-aachen.de
+```
+to boot yamato, wait for the boot to complete, start VNC and connect to it. 
+
 ### VNC on Windows
 
 To use VNC on Windows, you need to do the following:
