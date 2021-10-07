@@ -1,6 +1,6 @@
 ### RoboCup Asia Pacific Kickoff
 
-Participants: Mike, Mattheo, Nick, Tarik, Daniel, Sonjoa, Gjorgji, Till, Hendrik
+Participants: Mike, Matteo, Nick, Tarik, Daniel, Sonja, Gjorgji, Till, Hendrik
 
 Agenda:
  - Participation at RCAP: All of the participants above
