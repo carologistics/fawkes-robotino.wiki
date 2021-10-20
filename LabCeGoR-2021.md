@@ -2,7 +2,7 @@ Lab course at the KBSG in the winter term 2021/2022, see also [the KBSG website]
 
 # Meetings
 * Oct 13: Intro Meeting ([slides](labcegor2021/intro.pdf))
-* Oct 18: Goal Reasoning Fundamentals ([slides](labcegor2021/clips-exec-fundamentals.pdf)) and CLIPS Executive Implmentation ([slides](labcegor2021/clips-exec.pdf)) + [CLIPS code example](labcegor2021/hanoi.zip)
+* Oct 18: Goal Reasoning Fundamentals ([slides](labcegor2021/clips-exec-fundamentals.pdf)), CLIPS Executive Implmentation ([slides](labcegor2021/clips-exec.pdf)), CLIPS code [example](labcegor2021/hanoi.zip) + CLIPS [manual](http://clipsrules.sourceforge.net/documentation/v640/bpg.pdf)
 * Oct 25: Simulation Setup
 
 # Setup instructions
