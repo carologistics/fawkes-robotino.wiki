@@ -1,4 +1,4 @@
-Lab course at the KBSG in the winter term 2021/2022, see also [the KBSG website](https://kbsg.rwth-aachen.de/teaching/2020-ws/labcegor/).
+Lab course at the KBSG in the winter term 2021/2022, see also [the KBSG website](https://kbsg.rwth-aachen.de/teaching/2021-ws/labcegor/).
 
 # Meetings
 * Oct 13: Intro Meeting ([slides](labcegor2021/intro.pdf))
