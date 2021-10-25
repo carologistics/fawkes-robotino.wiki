@@ -17,7 +17,7 @@ On the lab machine:
 
 1. Run ansible:
 
-       ansible-pull -i localhost, -U git@github.com:carologistics/ansible.git -C common/simulation-setup --skip-tags packages,services simulation-setup.yml
+       ansible-pull -i localhost, -U git@github.com:carologistics/ansible.git --skip-tags packages,services simulation-setup.yml
 
 ## Group Assignment
 * Group 1: Anna, Jonathan Tarek
