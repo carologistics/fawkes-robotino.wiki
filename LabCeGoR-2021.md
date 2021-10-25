@@ -7,31 +7,7 @@ Lab course at the KBSG in the winter term 2021/2022, see also [the KBSG website]
 
 # Setup instructions
 ## Setting up your account and VNC
-1. Connect to kirk:
-
-       ssh $USER@kirk.kbsg.rwth-aachen.de
-
-   Your username is the first letter of your first name plus your last name (e.g., `tviehmann`).
-2. Change your password:
-
-       passwd
-
-3. Set a VNC password:
-
-       vncpasswd
-
-   VNC passwords are not stored in a safe way. Use a throw-away password!
-
-## SSH key setup for your local machine
-On your local machine:
-1. Generate an SSH key if you don't have one yet:
-
-       ssh-keygen
-
-2. Copy the key onto kirk:
-
-       ssh-copy-id $USER@kirk.kbsg.rwth-aachen.de
-
+See instructions here: [[ KBSG-VNC ]]
 ## Workspace setup
 On the lab machine:
 1. Create an SSH key and add it to your GitHub account
