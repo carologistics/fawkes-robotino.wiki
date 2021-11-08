@@ -100,3 +100,17 @@ The development workflow can be supported by automated agent tests. Agents may d
 The `make` target `integration-test`automatically runs all scripts from `test.d/` and is invoked within our buildkite pipeline.
 
 Feel free to define your own testbeds to test the core functions of your agents conveniently!
+
+
+### Useful bash macros
+
+```
+function frcss () {                                                             
+$FAWKES_DIR/bin/./gazsim.bash -x kill; $FAWKES_DIR/bin/./gazsim.bash -r -k -o  --central-agent m-central-clips-exec -m m-skill-sim -n 1
+# "$@"                                                                          
+}                                                                               
+function frcgs () {                                                             
+$FAWKES_DIR/bin/./gazsim.bash -x kill; killall gzserver; $FAWKES_DIR/bin/./gazsim.bash -x start -r -k -l --central-agent m-central-clips-exec -m gazsim-meta-skiller "$@"
+}
+
+```
