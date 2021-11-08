@@ -24,8 +24,13 @@ On the lab machine:
 
 ## Running the simulation
 
-1. `$ cd $FAWKES_DIR/bin; ./gazsim.bash -r -k --mongodb -n 1 -a`
+### Distributed agent:
+ --  `$ cd $FAWKES_DIR/bin; ./gazsim.bash -r -k --mongodb -n 1 -a`
     (See `./gazsim.bash -h` for the meaning of the flags)
+
+### Central agent:
+ -- `gazsim.bash -x start -r -k -l --central-agent m-central-clips-exec -m gazsim-meta-skiller`
+
 1. In the newly spawned gnome-terminal, you will find the following tabs:
    1. gazebo
    1. general roscore
