@@ -8,16 +8,9 @@ Lab course at the KBSG in the winter term 2021/2022, see also [the KBSG website]
 # Setup instructions
 ## Setting up your account and VNC
 See instructions here: [[ KBSG-VNC ]]
+
 ## Workspace setup
-On the lab machine:
-1. Create an SSH key and add it to your GitHub account
-1. Get the SSH fingerprint from github.com:
-
-       ssh-keyscan github.com >> ~/.ssh/known_hosts
-
-1. Run ansible:
-
-       ansible-pull -i localhost, -U git@github.com:carologistics/ansible.git --skip-tags packages,services simulation-setup.yml
+See instructions here: [[ Simulation-Setup ]]
 
 ## Group Assignment
 * Group 1: Anna, Jonathan, Tarek
@@ -25,26 +18,14 @@ On the lab machine:
 * Group 3: Alessandra, David
 * Group 4: Achim, Donijor
 
+### Task 1: Visit-All
+In order to get used to working with the Clips Executive, the first task is to write an agent that visits all machines on the field.
+You can use the fawkes-robotino branch `common/labcegor21` as baseline.
+There you can find an agent that lets the first robot drive to a base station.
+The configuration for the agent can be found in `fawkes-robotino/cfg/visitall-agent.yaml`
 
-# Running the simulation
+a) Get familiar with the current behavior of that agent, focus on the main components that are located in `fawkes-robotino/src/clips-specs/visit-all/`
 
-## Distributed Agent
-1. `$ cd $FAWKES_DIR/bin; ./gazsim.bash -r -k --mongodb -n 1 -a`
-    (See `./gazsim.bash -h` for the meaning of the flags)
-1. In the newly spawned gnome-terminal, you will find the following tabs:
-   1. gazebo
-   1. general roscore
-   1. roscore of robot 1
-   1. move base of robot 1
-   1. refbox
-   1. refbox shell (use this to control the game)
-   1. fawkes on robot 1 (check for log output)
-   1. fawkes simulation communication
-1. Switch to the refbox shell, then
-   1. Press F4 -> CYAN -> Carologistics
-   1. Press Space
-   1. Press F3 -> PRODUCTION
-1. The robot(s) should start moving now
+b) Adapt the agent to control a robot, such that it visits all machines of your team
 
-## Simulation Setup
-See instructions here: [[ Simulation-Setup ]]
+c) Use more than one robot to visit all machines of your team
