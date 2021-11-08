@@ -104,8 +104,9 @@ There are two options to simulate the agent:
 The development workflow can be supported by automated agent tests. Agents may define test scenarios (see https://github.com/carologistics/fawkes-robotino/blob/master/src/clips-specs/rcll/simtest.clp), which can be run via the supplied srcipts in the tests.d/ directory (see https://github.com/carologistics/fawkes-robotino/blob/master/tests.d/cx-simtest.bash).
 The `make` target `integration-test`automatically runs all scripts from `test.d/` and is invoked within our buildkite pipeline.
 
-Feel free to define your own testbeds to test the core functions of your agents conveniently!
+Any log output is put into `tests.out.d/`, you can observe the running simtest using `tmux a -t gazsim`
 
+Feel free to define your own testbeds to test the core functions of your agents conveniently!
 
 ### Useful bash macros
 
