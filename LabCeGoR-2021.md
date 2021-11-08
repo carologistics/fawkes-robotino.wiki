@@ -22,7 +22,7 @@ See instructions here: [[ Simulation-Setup ]]
 In order to get used to working with the Clips Executive, the first task is to write an agent that visits all machines on the field.
 You can use the fawkes-robotino branch `common/labcegor21` as baseline.
 There you can find an agent that lets the first robot drive to a base station.
-The configuration for the agent can be found in `fawkes-robotino/cfg/visitall-agent.yaml`
+The configuration for the agent can be found in `fawkes-robotino/cfg/conf.d/visitall-agent.yaml`
 
 a) Get familiar with the current behavior of that agent, focus on the main components that are located in `fawkes-robotino/src/clips-specs/visit-all/`
 
