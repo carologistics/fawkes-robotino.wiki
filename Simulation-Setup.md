@@ -17,9 +17,9 @@ On the lab machine:
    This should set up the following:
    * The fawkes-robotino repository in `~/fawkes-robotino`
    * The ROS workspace in `~/catkin_ws`
-   * The RefBox in `~/rcll-refbox` (note that it currently uses an old branch that is compatible with Gazebo)
+   * The RefBox in `~/rcll-refbox`
    * The Gazebo RCLL plugins in `~/gazebo-rcll`
-   * Bash environment setup in `~/.bashrc`
+   * Bash environment setup in `~/.bashrc` (and `~/.carologistics_bashrc`)
 
 
 ## Running the simulation
@@ -86,7 +86,10 @@ There are two options to simulate the agent:
   * No visualization, as no robot actually moves
   * To see what's going on: Use webview, refbox, log files
 
-To use the skiller simulation, you need to switch the refbox to the latest `master` branch (and rebuild). Then, run
+### Central Agent Skiller Simulation
+
+    `./gazsim.bash -o -r --mongodb -m m-skill-sim --central-agent m-central-clips-exec`
+
 
     ./gazsim.bash -x start -o -k -r --mongodb -m m-skill-sim-clips-exec 
 
