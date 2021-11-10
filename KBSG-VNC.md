@@ -8,10 +8,21 @@ We will create an account for you that allows you to access all KBSG workstation
 
 ## SSH Bootstrapping
 
+### Setup when you have access to a lab machine
+
+1. Create a SSH key on the machine from which you want to connect to a lab machine.
+2. On any lab machine, log in to your account
+3. Add the public key of the key pair created in 1. to the file `~/.ssh/authorized_keys` (create that file if it does not exist
+
+Proceed with the next section.
+
+### Setup when you cannot physically access a lab machine
 This is only necessary if
 
 1. You cannot get physical access to a KBSG workstation (e.g., due to a lockdown).
 2. You don't have SSH access with key authentication yet.
+
+This procedure **should only be used as last resort** if the normal setup is not possible.
 
 To bootstrap SSH key authentication:
 1. Send an email to [admin@kbsg.rwth-aachen.de](mailto:admin@kbsg.rwth-aachen.de) so we can enable password login
