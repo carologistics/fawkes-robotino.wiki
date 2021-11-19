@@ -92,15 +92,15 @@ You can also configure [SSH ProxyJumping](https://en.wikibooks.org/wiki/OpenSSH/
 
 
 ### Connect to the workstation
-Whenever you want to connect to a workstation, do the following:
+Whenever you want to connect to a workstation named `$workstation`, do the following:
+
+1. Boot the machine if it is not running already:
+
+       $ ssh kirk.kbsg.rwth-aachen.de wakemachine $workstation
 
 1. On the workstation, run `startvnc.bash`.
 
-   Tip: You can also directly do this via SSH. On your local machine, run:
-
        $ ssh $workstation.kbsg.rwth-aachen.de startvnc.bash
-
-   where `$workstation` is the machine that you want to connect to.
 
 1. The script tells you the command that you need to run to connect to the workstation.
 
