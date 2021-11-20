@@ -1,6 +1,7 @@
 Here you can find the transcripts of meetings.
 
 ### 2021
+* [[ 2021-11-20-Central-Agent-Priority-Discussion ]]
 * [[ 2021-09-29-RoboCup-Asia-Pacific-Kickoff ]]
 * [[ 2021 07 01 DEBRIEF 2021 ]]
 * [[ 2021-05-16-Agent-Goal-Tree-Nodes ]]
