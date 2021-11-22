@@ -30,6 +30,8 @@ b) Adapt the agent to control a robot, such that it visits all machines of your 
 
 c) Use more than one robot to visit all machines of your team
 
+If you completed the tasks above, provide me with a link to a corresponding buildkite build and move on to task 2.
+
 ### Task 2: Production
 Pull the latest revision  of `common/labcegor21` and the latest fawkes `master`. There you find a similar structure to the one from the visitall task:
 1. The default agent that is started by the clips-executive is  now called `rcll-labcegor21` (see `fawkes-robotino/cfg/conf.d/clips-executive.yaml`)
@@ -37,7 +39,7 @@ Pull the latest revision  of `common/labcegor21` and the latest fawkes `master`.
 3. Some skeleton code can be found in `fawkes-robotino/src/clips-specs/rcll-labcegor21/`, which lets a robot drive to the cap station C-CS1 to buffer a cap. You might find the `fixed-sequence.clp` helpful as it contains plans for most of the sub-tasks you need to solve. You can of course change them as you please.
 4. The old refbox-shell is now replaced by a webfrontend (`rcll-refbox-frontend`). In order to use it, make sure to add the correct path to your `.bashrc` (by adding a line `export RCLL_REFBOX_FRONTEND_DIR=~/rcll-refbox-frontend`).
 
-Your task is to build an agent that can produce the orders that are given by the refbox. You can follow along the following milestones to achieve this:
+Your task is to build an agent that can produce the orders that are given by the refbox, the rules of the game can be [found here](https://github.com/robocup-logistics/rcll-rulebook/releases). You can follow along the following milestones to achieve this:
 
 a) Get familiar with the current behavior of that agent
 
