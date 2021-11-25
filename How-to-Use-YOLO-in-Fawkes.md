@@ -36,7 +36,7 @@ relative to your darknet directory or its absolute path and can be placed anywhe
     * network structure and weights: yolo.weights and yolo.cfg
     * (optional) wait_between_detections
 
-3. start script
+3. start RCAP_mps_detection
     * a key press skips the between detections
 
 ### (Re-)Train YOLO
