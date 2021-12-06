@@ -92,6 +92,22 @@ You can also configure [SSH ProxyJumping](https://en.wikibooks.org/wiki/OpenSSH/
 
 
 ### Connect to the workstation
+Available workstations:
+ - defiant
+ - enterprise
+ - agamemnon
+ - orinoco
+ - stargazer
+ - pegasus
+ - voyager
+ - dallas
+ - yamato
+ - venture
+ - alhambra
+ - california
+
+
+
 Whenever you want to connect to a workstation named `$workstation`, do the following:
 
 1. Boot the machine if it is not running already:
