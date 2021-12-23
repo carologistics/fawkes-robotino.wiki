@@ -25,11 +25,16 @@ On the lab machine:
 ## Running the simulation
 
 ### Distributed agent:
- --  `$ cd $FAWKES_DIR/bin; ./gazsim.bash -r -k --mongodb -n 1 -a`
-    (See `./gazsim.bash -h` for the meaning of the flags)
+```
+$ cd $FAWKES_DIR/bin; ./gazsim.bash -r -k --mongodb -n 1 -a --refbox-args "--cfg-simulation simulation/gazebo_simulation.yaml"
+```
+
+See `./gazsim.bash -h` for the meaning of the flags.
 
 ### Central agent:
- -- `gazsim.bash -x start -r -k -l --central-agent m-central-clips-exec -m gazsim-meta-skiller`
+```
+cd $FAWKES_DIR/bin; ./gazsim.bash -r -k -l --central-agent m-central-clips-exec -m gazsim-meta-skiller --refbox-args "--cfg-simulation simulation/gazebo_simulation.yaml"
+```
 
 1. In the newly spawned gnome-terminal, you will find the following tabs:
    1. gazebo
