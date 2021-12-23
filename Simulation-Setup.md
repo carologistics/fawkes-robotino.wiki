@@ -93,11 +93,11 @@ There are two options to simulate the agent:
 
 ### Distributed Agent Skiller Simulation
 
-    ./gazsim.bash -o -r --mongodb -m m-distributed-skill-sim-clips-exec
+    ./gazsim.bash -o -r --mongodb -m m-distributed-skill-sim-clips-exec --refbox-args "--cfg-mps mps/mockup_mps.yaml"
 
 ### Central Agent Skiller Simulation
 
-    ./gazsim.bash -o -r --mongodb -m m-skill-sim --central-agent m-central-clips-exec
+    ./gazsim.bash -o -r --mongodb -m m-skill-sim --central-agent m-central-clips-exec --refbox-args "--cfg-mps mps/mockup_mps.yaml"
 
 ### Automated Simulation Tests
 
@@ -112,11 +112,10 @@ Feel free to define your own testbeds to test the core functions of your agents 
 
 ```
 function frcss () {                                                             
-$FAWKES_DIR/bin/./gazsim.bash -x kill; $FAWKES_DIR/bin/./gazsim.bash -r -k -o  --central-agent m-central-clips-exec -m m-skill-sim -n 1
-# "$@"                                                                          
-}                                                                               
+$FAWKES_DIR/bin/./gazsim.bash -x kill; $FAWKES_DIR/bin/./gazsim.bash -r -k -o  --central-agent m-central-clips-exec -m m-skill-sim -n 1 --refbox-args "--cfg-mps mps/mockup_mps.yaml" "$@"
+}
 function frcgs () {                                                             
-$FAWKES_DIR/bin/./gazsim.bash -x kill; killall gzserver; $FAWKES_DIR/bin/./gazsim.bash -x start -r -k -l --central-agent m-central-clips-exec -m gazsim-meta-skiller "$@"
+$FAWKES_DIR/bin/./gazsim.bash -x kill; killall gzserver; $FAWKES_DIR/bin/./gazsim.bash -x start -r -k -l --central-agent m-central-clips-exec -m gazsim-meta-skiller --refbox-args "--cfg-simulation simulation/gazebo_simulation.yaml" "$@"
 }
 
 ```
