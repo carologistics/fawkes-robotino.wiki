@@ -142,10 +142,10 @@ to boot yamato, wait for the boot to complete, start VNC and connect to it.
 
 #### Long-running sessions
 
-By default, a session is automatically terminated after 24 hours. If you need to have a long-running session, e.g., because you are running a benchmark, then create the empty file `~/.config/allow-long-session`, e.g., with:
+By default, a session is automatically terminated after 24 hours. If you need to have a long-running session, e.g., because you are running a benchmark, then create the empty file `/tmp/long-session-$USER`, e.g., with:
 
 ```
-touch ~/.config/allow-long-session
+touch /tmp/long-session-$USER
 ```
 
 Please remember to remove the file when you no longer need the long-running session.
