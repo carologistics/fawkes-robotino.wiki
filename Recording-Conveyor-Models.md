@@ -9,8 +9,11 @@ In `cfg/conf.d/conveyor_pose.yaml`
 Then start fawkes and `conveyor_pose` will now keep atomically overwriting record_path with the current trimmed scene.
 You may need to restart the ros-pcl plugin after conveyor pose is loaded.
 
+In RVIZ switch fixed frame from `map` to `base_link` and `Views` to `XYOrbits`. Style from `flat_squares` to `points` and increase pixel size if needed.
 
-- move the gripper to `(0,0,0)` in the `conveyor_calib` frame
+
+
+- move the gripper to `(0,0,0)` in the `conveyor_calib` frame (using `./skillet "gripper_commands{command='MOVEABS', x=0.0, y=0.0, z=0.0, target_frame='conveyor_calib'}"`)
 - open up rviz and display the following topics:
    - TF gripper_fingers_record
    - TF conveyor_cam
