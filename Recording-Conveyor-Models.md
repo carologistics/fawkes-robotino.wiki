@@ -1,0 +1,20 @@
+ This page documents the Carologistics' conveyor detection system. As of 2019, it is comprised of the `conveyor_plane` and `conveyor_pose` plugins.
+Recording Models
+
+In `cfg/conf.d/conveyor_pose.yaml`
+
+    set `record_model: true`
+    define record_path: `name_of_model.pcd`
+
+Then start fawkes and `conveyor_pose` will now keep atomically overwriting record_path with the current trimmed scene.
+
+- move the gripper to `(0,0,0)` in the `conveyor_calib` frame
+- open up rviz and display the following topics:
+   - TF gripper_fingers_record
+   - TF conveyor_cam
+   - PointCloud2 /fawkes_pcls/trimmed
+   - PointCloud2 /fawkes_pcls/model 
+
+Move the robot/MPS to position the `gripper_fingers_record` frame where you want the origin of the model to be. The model that is being written is displayed twice, once at its "real" location (topic `/fawkes_pcls/trimmed`), and once with its origin transformed into the camera frame (topic `/fawkes_pcls/model`).
+    Adjust the trim box to crop out anything you don't want in the model.
+    Make a few copies of the recorded model and pick out a "good" one. A good model should not be too spotty (i.e. no "holes" or gaps where there should be points) and it shouldn't be too noisy or distorted by artifacts (can be caused by shiny/reflective surfaces). Models can be edited with ​[CloudCompare](https://www.danielgm.net/cc/). 
