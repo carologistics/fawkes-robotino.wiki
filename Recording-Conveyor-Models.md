@@ -7,6 +7,8 @@ In `cfg/conf.d/conveyor_pose.yaml`
     define record_path: `name_of_model.pcd`
 
 Then start fawkes and `conveyor_pose` will now keep atomically overwriting record_path with the current trimmed scene.
+You may need to restart the ros-pcl plugin after conveyor pose is loaded.
+
 
 - move the gripper to `(0,0,0)` in the `conveyor_calib` frame
 - open up rviz and display the following topics:
