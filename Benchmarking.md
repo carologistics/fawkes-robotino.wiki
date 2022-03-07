@@ -8,8 +8,8 @@ Once your mongodb is set up with game-reports they may be used to restore the ga
 1. Make sure the RefBox is built with mongodb (pay attention when `make` is running)
 2. Configure the RefBox to run with mongodb (see [cfg/mongodb/enable_mongodb.yaml](https://github.com/robocup-logistics/rcll-refbox/tree/master/cfg/mongodb/enable_mongodb.yaml))
 3. Customize the randomization to your needs (see for example [a full restore of a game setup](https://github.com/robocup-logistics/rcll-refbox/tree/master/cfg/game/load_game.yaml))
-4. Specify the game-report from which you want to load from (`game/load-from-report`). The predefined games from the dump are named `benchmark_i` where `1 <= i <= 100`
-5. Specify the name under which the game is recorded (`game/store-to-report`). All relevant info to evaluate played games can be found in the game report that is stored when playing a game.
+    - Specify the game-report from which you want to load from (`game/load-from-report`). The predefined games from the dump are named `benchmark_i` where `1 <= i <= 100`
+    - Specify the name under which the game is recorded (`game/store-to-report`). All relevant info to evaluate played games can be found in the game report that is stored when playing a game.
 
 The RefBox also offers a script to automatically evaluate the games based on the stored game reports.  You can check it out [here](https://github.com/robocup-logistics/rcll-refbox/tree/master/etc/scripts/extract_game_report_data.yaml)
 
