@@ -33,7 +33,7 @@ Starting screen (`sf`) will automaticly start/enter a screen session with 5 shel
 e.g. `./fawkes m-base-full-ros2,m-skiller`                                      
                                                                                 
                                                                                 
-## 3. MAP/LOCALIZATION                                                          
+## 3. Map/Localization                                                          
                                                                                 
 To interact with the robotino published messages, the Domain id has to be exported:
 `export ROS_DOMAIN_ID=41`                                                       
