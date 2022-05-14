@@ -19,11 +19,11 @@
 - Update ~/.ssh/config:                                                                                                     
 `                                                                                                                      
 Host rb1                                                                                                               
-!-User robotino                                                                 
+ User robotino                                                                 
 Host rb2                                                                        
-!-User robotino                                                                 
+ User robotino                                                                 
 Host rb3                                                                        
-!-User robotino                                                                 
+ User robotino                                                                 
 `                                                                               
 `ssh-copy-id rb3`                                                                 
 -> Accessing the robots is now possible via `ssh rb(1-3)`                                
