@@ -41,8 +41,8 @@ Using rviz2 you should now be able to access the messages and visualize the map,
 Frames (X should be exchanges with the wanted robotino nr):                     
 - laserscan: `/robotinobaseX/fawkes_scans/Laser_urg_filtered_360`               
 - Add TF                                                                        
-- Map `/robotinobase3/global_costmap/costmap`                                   
-- Costmap `/robotinobase3/global_costmap/map`                                   
-- To be able to use the pose estimate: right click on pos estimate; tool properties; and change the topic to  `/robotinpobaseX/interaction`, also change goal-pose to `/robotinobase3/goal_pose`
+- Map `/robotinobaseX/global_costmap/costmap`                                   
+- Costmap `/robotinobaseX/global_costmap/map`                                   
+- To be able to use the pose estimate: right click on pos estimate; tool properties; and change the topic to  `/robotinpobaseX/interaction`, also change goal-pose to `/robotinobaseX/goal_pose`
 Common Issues:                                                                  
 - The laserlines are tilting cosntantly while standing still: Restart the Imu by repluging it.                                                                            
