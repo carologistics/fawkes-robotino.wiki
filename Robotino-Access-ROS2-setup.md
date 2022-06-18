@@ -2,7 +2,7 @@
 ## 1. ROS2 Setup                                                                
                                                                                 
 - [Install](https://docs.ros.org/en/galactic/Installation/Fedora-Development-Setup.html) the needed dependencies
-- Download ROS2, you can follow the first 2 [instructions](https://docs.ros.org/en/galactic/Installation/Ubuntu-Development-Setup.html#galactic-linux-dev-get-ros2-code).
+- Download ROS2, you can follow the first 2 (Get Ros2 code, rosdep) [instructions](https://docs.ros.org/en/galactic/Installation/Ubuntu-Development-Setup.html#galactic-linux-dev-get-ros2-code).
 - The build command differs from the listed one:                                
 `colcon build --symlink-install --cmake-args -DBUILD_TESTING=OFF`                                                  
 - If you didn't installed ROS1 beforehand you have to ignore the ros1-bridge via:                                      
