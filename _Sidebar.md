@@ -7,6 +7,7 @@
 * [[ Benchmarking  ]]
 * [[ LabCeGoR-2020  ]]
 * [[ LabCeGoR-2021  ]]
+* [[ LabCeGoR-2022  ]]
 * [[ Workflows ]]
 * [[ Recording-Conveyor-Models ]]
 * [[ Miscellaneous]]
