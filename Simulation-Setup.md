@@ -12,7 +12,7 @@ On the lab machine:
 
 1. Run ansible:
 
-       ansible-pull -i localhost, -U git@github.com:carologistics/ansible.git --skip-tags packages,services simulation-setup.yml
+       ansible-pull -i localhost, -U git@github.com:carologistics/ansible.git -C tviehmann/labcegor22 --skip-tags packages,services,gazebo simulation-setup.yml
 
    This should set up the following:
    * The fawkes-robotino repository in `~/fawkes-robotino`
