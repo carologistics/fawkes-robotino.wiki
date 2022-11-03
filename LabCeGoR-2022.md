@@ -12,7 +12,6 @@ See instructions here: [[ KBSG-VNC ]]
 See instructions here: [[ Simulation-Setup ]]
 
 ## Group Assignment
-* Group 1: 
-* Group 2: 
-* Group 3: 
-* Group 4: 
+* Group 1: Vishwas, Mazhd
+* Group 2: Ang, Hanbin
+* Group 3: David, Anis, Falk
