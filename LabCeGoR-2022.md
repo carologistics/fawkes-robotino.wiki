@@ -16,12 +16,27 @@ See instructions here: [[ Simulation-Setup ]]
 * Group 2: Ang, Hanbin
 * Group 3: David, Anis, Falk
 
+# Git Usage
+Make sure your name and email address (rwth address) is correctly set in the global git config of your lab machine.
+```
+10:43 $ git config --global user.name
+Tarik Viehmann
+10:43 $ git config --global user.email
+viehmann@kbsg.rwth-aachen.de
+```
+
+Please utilize the following naming scheme for your branches:
+labcegor22_<group-number>/<branchname>
+or
+<username>/<branchname>
+
 # Task 1: Visit-All
 
-In order to get used to working with the Clips Executive, the first task is to write an agent that visits all machines on the field. You can use the fawkes-robotino branch `common/labcegor22` as baseline. There you can find an agent that lets the first robot drive to a base station. The configuration for the agent can be found in `fawkes-robotino/cfg/conf.d/clips-executive.yaml`
+In order to get used to working with the Clips Executive, the first task is to write an agent that visits all machines on the field. You can use the fawkes-robotino branch `common/labcegor22` as baseline. There you can find an agent that lets the first robot drive to a base station. The configuration for the agent can be found in `fawkes-robotino/cfg/conf.d/clips-executive.yaml`.
 
 a) Get familiar with the current behavior of that agent, focus on the main components that are located in `fawkes-robotino/src/clips-specs/visit-all/` (for completeness, the clips code of the clips-executive core module can be found on `fawkes-robotino/fawkes/src/plugins/clips-executive/clips`).
 A useful tool to see what is currently happening is to look into the frontend of the central agent (`localhost:8091`). Likewise, the log file `debug11_YYYY-MM-DD_HH-MM-SS.log` find out what has happened throughout the execution, `debug11_latest.log` always points to the latest log file.
+It may be helpful to revisit the basics of the CLIPS-Executive by looking at the slides from the introductory meeting. 
 
 b) Adapt the agent to control a robot, such that it visits all machines of your team
 
