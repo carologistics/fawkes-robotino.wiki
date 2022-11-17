@@ -26,5 +26,3 @@ A useful tool to see what is currently happening is to look into the frontend of
 b) Adapt the agent to control a robot, such that it visits all machines of your team
 
 c) Use more than one robot to visit all machines of your team
-
-If you completed the tasks above, provide me with a link to a corresponding buildkite build and move on to task 2.
