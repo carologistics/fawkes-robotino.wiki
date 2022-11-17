@@ -12,7 +12,7 @@ See instructions here: [[ KBSG-VNC ]]
 See instructions here: [[ Simulation-Setup ]]
 
 ## Group Assignment
-* Group 1: Vishwas, Mazhd, Rishabh [[labcegor22-Group1]]
+* Group 1: Vishwas, Mazhd, Rishabh [[(group 1 wiki)|labcegor22-Group1]]
 * Group 2: Ang, Hanbin
 * Group 3: David, Anis, Falk
 
@@ -26,9 +26,9 @@ viehmann@kbsg.rwth-aachen.de
 ```
 
 Please utilize the following naming scheme for your branches:
-labcegor22_<group-number>/<branchname>
+`labcegor22_<group-number>/<branchname>`
 or
-<username>/<branchname>
+`<username>/<branchname>`
 
 # Task 1: Visit-All
 
