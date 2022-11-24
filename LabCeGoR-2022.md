@@ -25,10 +25,7 @@ Tarik Viehmann
 viehmann@kbsg.rwth-aachen.de
 ```
 
-Please utilize the following naming scheme for your branches:
-`labcegor22_<group-number>/<branchname>`
-or
-`<username>/<branchname>`
+Further, check [[Workflows]] for guidelines of how to name your branches and how to write commit messages.
 
 # Task 1: Visit-All
 
