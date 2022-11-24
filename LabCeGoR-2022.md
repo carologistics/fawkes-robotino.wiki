@@ -13,7 +13,7 @@ See instructions here: [[ Simulation-Setup ]]
 
 ## Group Assignment
 * Group 1: Vishwas, Mazhd, Rishabh [[(group 1 wiki)|labcegor22-Group1]]
-* Group 2: Ang, Hanbin
+* Group 2: Ang, Hanbin [[(group 2 wiki)|labcegor22-Group2]]
 * Group 3: David, Anis, Falk [[(group 3 wiki)|labcegor22-Group3]]
 
 # Git Usage
