@@ -1,1 +1,11 @@
-This is a placeholder
+### What we discovered so far regarding Task 1:
+
+- Machine names and types are hard-coded into the domain (visitall-domain.clp).
+- The relevant action is called "_visit [mps] [mps-side] [mps-team]_": To visit a machine add the respective action-plan to fixed-sequence.clp.
+- Filter _debug11_ for "_action-name visit_" and "_(state _" or "_(state RUNNING)_" to verify whether the visit was executed. 
+
+#### Next steps:
+
+- Loop over all known mps and add respective action-plan to fixed-sequence.clp using a state query.
+- multiple robots
+
