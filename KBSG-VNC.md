@@ -101,8 +101,8 @@ Available workstations:
  - pegasus
  - voyager
  - dallas
- - yamato
- - venture
+ - yamato (with GPU; on Fedora 35, do not use unless you need to stay on Fedora 35)
+ - venture (with GPU)
  - alhambra
  - california
 
