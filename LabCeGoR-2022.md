@@ -3,6 +3,7 @@ Lab course at the KBSG in the winter term 2022/2023, see also [the KBSG website]
 # Meetings
 * Oct 20: Intro Meeting ([slides](labcegor2022/intro.pdf))
 * Oct 27: Goal Reasoning Fundamentals ([slides](labcegor2022/clips-exec-fundamentals.pdf)), CLIPS Executive Implmentation ([slides](labcegor2022/clips-exec.pdf)), [CLIPS code example](labcegor2022/hanoi.zip) and [CLIPS manual](http://clipsrules.sourceforge.net/documentation/v630/bpg.pdf)
+* Dec 08: Start with Task 2, see the [official rulebook](https://github.com/robocup-logistics/rcll-rulebook/releases/download/2022/rulebook2022.pdf) for details.
 
 # Setup instructions
 ## Setting up your account and VNC
