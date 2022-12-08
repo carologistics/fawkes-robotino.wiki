@@ -39,3 +39,28 @@ It may be helpful to revisit the basics of the CLIPS-Executive by looking at the
 b) Adapt the agent to control a robot, such that it visits all machines of your team
 
 c) Use more than one robot to visit all machines of your team
+
+
+# Task 2: Playing the RCLL Game
+
+Pull the latest revision  of `common/labcegor22` (you will likely need to hard reset via `git reset --hard origin/common/labcegor22` if your local revision of the `common/labcegor22` branch diverged) and the latest fawkes `master`. There you find a similar structure to the one from the visitall task:
+1. The default agent that is started by the clips-executive is  now called `labcegor`
+2. The agent specification for that agent can be found in `fawkes-robotino/cfg/conf.d/clips-executive.yaml`.
+3. Some skeleton code can be found in `fawkes-robotino/src/clips-specs/labcegor/`, which lets a robot drive to the cap station C-CS1 to buffer 
+a cap.
+
+Before this branch works you will need to follow the following steps:
+1. go to the `~/rcll-refbox` directory and check out the branch `tviehmann/labcegor22`.
+2. re-build the protobuf messages by doing `cd ~/rcll-refbox/src/msgs/ ; make clean; make`
+3. re-build the protobuf messages within fawkes robotino by doing `cd ~/fawkes-robotino/src/libs/llsf_msgs/ ; make clean; make`
+
+Your task is to build an agent that can produce the orders that are given by the refbox, the rules of the game can be [found here](https://github.com/robocup-logistics/rcll-rulebook/releases). You will need to define your own goals, select them according to your production strategy and distribute them among your robots and craft suitable plans. You can follow along the following milestones to achieve this:
+
+a) Get familiar with the current behavior of that agent
+
+b) Adapt the agent to control a robot to produce a simple product to completion
+
+c) Collaborate with multiple robots to complete a product
+
+d) Build multiple orders simultaneously
+
