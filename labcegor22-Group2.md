@@ -1,3 +1,6 @@
+what we found or learned:
+there is action called _visit_
+
 what we did:  
 define object( stations in _visitall-domain.clp_)  
 create goals, plans and plan actions( in _goal-reasoner.clp_ and fixed-sequence.clp)  
