@@ -51,7 +51,7 @@ a cap.
 
 Before this branch works you will need to follow the following steps:
 1. go to the `~/rcll-refbox` directory and check out the branch `tviehmann/labcegor22`.
-2. re-build the protobuf messages by doing `cd ~/rcll-refbox/src/msgs/ ; make clean; make`
+2. re-build the whole refbox by doing `cd ~/rcll-refbox/ ; make clean; make -j$(nproc)`
 3. re-build the protobuf messages within fawkes robotino by doing `cd ~/fawkes-robotino/src/libs/llsf_msgs/ ; make clean; make`
 
 Your task is to build an agent that can produce the orders that are given by the refbox, the rules of the game can be [found here](https://github.com/robocup-logistics/rcll-rulebook/releases). You will need to define your own goals, select them according to your production strategy and distribute them among your robots and craft suitable plans. You can follow along the following milestones to achieve this:
