@@ -1,5 +1,6 @@
 what we found or learned:  
-there is action called _visit_
+There is action called _visit_.  
+Actions we need or we can use are under _action-mapping_ in file _clips-executive.yaml_.
 
 what we did:  
 define object( stations in _visitall-domain.clp_)  
