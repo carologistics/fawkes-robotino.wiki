@@ -1,3 +1,4 @@
+#Task 1
 what we found or learned:  
 There is action called _visit_.  
 Actions we need or we can use are under _action-mapping_ in file _clips-executive.yaml_.
@@ -7,4 +8,15 @@ define object( stations in _visitall-domain.clp_)
 create goals, plans and plan actions( in _goal-reasoner.clp_ and fixed-sequence.clp)  
 
 debug: comment this line( _goal-reasoner.clp_)  
-_;(wm-fact (key navgraph waitzone generated) (value TRUE))_
+_;(wm-fact (key navgraph waitzone generated) (value TRUE))_  
+
+##Task 2
+Pipeline:  
+1. Base Station prepare to provide base
+2. Robot retrieves base
+3. Ring Station prepare ring before base arriving
+4. Ring Station mount the ring upon the base
+5. robote retrieves the product
+6. repeat 4. and 5. until a wished product of the order is done
+7. Deliver station prepare the slide
+8. robot deliver the product to DS
