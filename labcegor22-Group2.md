@@ -21,5 +21,8 @@ Pipeline:
 7. Deliver station prepare the slide
 8. robot deliver the product to DS  
 
-The action:
-tbd
+The action:  
+1. prepare (statino  
+2. retrieves (robot
+3. deliver (robot
+4. mount (station
