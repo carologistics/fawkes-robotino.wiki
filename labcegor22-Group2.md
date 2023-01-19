@@ -16,13 +16,14 @@ Pipeline:
 2. Robot retrieves base
 3. Ring Station prepare ring before base arriving
 4. Ring Station mount the ring upon the base
-5. robote retrieves the product
+5. robote retrieves the WP(workpiece)
 6. repeat 4. and 5. until a wished product of the order is done
 7. Deliver station prepare the slide
 8. robot deliver the product to DS  
 
 The action:  
-1. prepare (statino  
+1. prepare (station)   
 2. retrieves (robot
-3. deliver (robot
-4. mount (station
+3. deliver (robot) : wp-put-slide-cc, wp-get-shelf
+4. mount (station) 
+5. move (robot) : move
