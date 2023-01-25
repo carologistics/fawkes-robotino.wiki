@@ -21,7 +21,7 @@ Pipeline:
 7. Deliver station prepare the slide
 8. robot deliver the product to DS  
 
-The action:  
+The action: ('fawkes-robotino/cfg/conf.d/clips-executive.yaml')  
 1. prepare (station)   
 2. retrieves (robot
 3. deliver (robot) : wp-put-slide-cc, wp-get-shelf
