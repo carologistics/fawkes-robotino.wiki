@@ -28,4 +28,7 @@ The action: (`fawkes-robotino/cfg/conf.d/clips-executive.yaml` from line 121)
 4. mount (station) 
 5. move (robot) : move
 
-While create the goaltree, use salience to control the priority or create the subgoals at the same time.
+todo:
+While creating the goaltree, use salience to control the priority or create the subgoals simultaneously.  
+define the wp during the program, assert(...)
+why should an additional base be paid for a ring?
