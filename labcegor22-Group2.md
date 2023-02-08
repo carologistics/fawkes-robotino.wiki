@@ -13,8 +13,8 @@ _;(wm-fact (key navgraph waitzone generated) (value TRUE))_
 #Task 2  
 Pipeline:  
 1. Base Station prepare to provide base
-2. Robot retrieves base
-3. Ring Station prepare ring before base arriving
+2. Robot retrieves base  
+3. Ring Station prepare ring before base arriving  
 4. Ring Station mount the ring upon the base
 5. robote retrieves the WP(workpiece)
 6. repeat 4. and 5. until a wished product of the order is done
@@ -30,5 +30,5 @@ The action: (`fawkes-robotino/cfg/conf.d/clips-executive.yaml` from line 121)
 
 todo:
 While creating the goaltree, use salience to control the priority or create the subgoals simultaneously.  
-define the wp during the program, assert(...)
-why should an additional base be paid for a ring?
+define the wp during the program, assert(...)  
+why should an additional base be paid for a ring?  
