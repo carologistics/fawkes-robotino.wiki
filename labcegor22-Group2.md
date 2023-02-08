@@ -27,3 +27,5 @@ The action: (`fawkes-robotino/cfg/conf.d/clips-executive.yaml` from line 121)
 3. deliver (robot) : wp-put-slide-cc, wp-get-shelf
 4. mount (station) 
 5. move (robot) : move
+
+While create the goaltree, use salience to control the priority or create the subgoals at the same time.
