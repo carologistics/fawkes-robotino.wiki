@@ -14,7 +14,7 @@ Refbox:
      1. windows 1: `cd rcll-refbox/bin`, 
                    `./rcll_normal_startup.bash`
 1. connect to the frontend in your browser (currently: http://172.26.108.62:8080/)
-1. on the top right, enter: localhost:1234
+1. on the top right, enter: 172.26.108.62:1234
 1. start game by entering team name and start the game
 1. pause until the central agent is ready and continue with the production phase
 
