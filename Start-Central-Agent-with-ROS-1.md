@@ -7,12 +7,11 @@ Bots:
     1. windows 2: `roslaunch robotino_move_base robotino_move_base.launch`
 1. localize all bots using RVIZ with: `xrun rviz rviz`
 
-1. Refbox:
+Refbox:
 1. change all MPS in use from mockup to plc: `vim rcll-refbox/cfg/mps/carologistics_mps.yaml`
 1. start Refbox
-     1. windows 0: start frondend with: `npm run serve`
-     1. windows 1: `roscore`
-     1. windows 2: `cd rcll-refbox/bin`, 
+     1. windows 0: start frondend with: `npm run serve` (if not running already)
+     1. windows 1: `cd rcll-refbox/bin`, 
                    `./rcll_normal_startup.bash`
 1. connect to the frontend in your browser (currently: http://172.26.108.62:8080/)
 1. on the top right, enter: localhost:1234
