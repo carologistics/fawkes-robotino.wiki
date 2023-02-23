@@ -1,3 +1,6 @@
+#something useful
+vscode fold all: strg(ctrl) + k + 0
+
 #Task 1
 what we found or learned:  
 There is action called _visit_.  
