@@ -1,9 +1,9 @@
 # something useful  
 ## git 
 git add .  
-git commit -m "sth"
-git push
-git branch -b newbanch
+git commit -m "sth"  
+git push  
+git branch -b newbanch  
 
 ## vscode fold all:  
 strg(ctrl) + k + 0  
