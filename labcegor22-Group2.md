@@ -1,8 +1,14 @@
 # something useful  
-vscode fold all:  
+## git 
+git add .  
+git commit -m "sth"
+git push
+git branch -b newbanch
+
+## vscode fold all:  
 strg(ctrl) + k + 0  
 
-vim find something:   
+## vim find something:   
 /goal-c0
 
 # Task 1
