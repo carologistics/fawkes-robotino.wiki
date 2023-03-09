@@ -9,7 +9,10 @@ git branch -b newbanch
 strg(ctrl) + k + 0  
 
 ## vim find something:   
+/ + "something you wanted": vim will highlight the matching content.
+for example:
 /goal-c0
+
 
 # Task 1
 what we found or learned:  
