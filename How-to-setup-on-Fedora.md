@@ -65,7 +65,7 @@ sed -i "s/Boost::/boost_" /usr/lib64/pkgconfig/gazebo.pc
 
 Run the initial `ansible-pull` again.
 
-If anything worked you should be able to run `make -j` or single-threaded `make` in the fawkes-robotino directory.
+If everything worked you should be able to run `make -j` or single-threaded `make` in the fawkes-robotino directory.
 ---
 > **_NOTE:_** Depending on your Memory size your Fedora may crash during `make`. Force Reboot and `make` again.
 ---
