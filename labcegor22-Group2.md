@@ -48,3 +48,4 @@ todo:
 While creating the goaltree, use salience to control the priority or create the subgoals simultaneously.  
 define the wp during the program, assert(...)  
 why should an additional base be paid for a ring?  
+We might use RUN-ENDLESS type goal to realize the task-selection loop. 
