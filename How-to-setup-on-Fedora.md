@@ -58,7 +58,7 @@ Another Error you will encounter is while running ansible or making fawkes-robot
 /usr/bin/ld: cannot find -lBoost::date_time: No such file or directory
 ```
 
-Inorder to fix it you need to change in `/usr/lib64/pkgconfig/gazebo.pc` all instance of `Boost::`` to ``boost_``. You can do that by runnin this command as **root**
+Inorder to fix it you need to change in `/usr/lib64/pkgconfig/gazebo.pc` all instance of `Boost::` to `boost_`. You can do that by runnin this command as **root**
 ```
 sed -i "s/Boost::/boost_" /usr/lib64/pkgconfig/gazebo.pc
 ```
