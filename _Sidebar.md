@@ -4,6 +4,7 @@
 * [[ KBSG-VNC  ]]
 * [[ Expert-Talk-Slides  ]]
 * [[ Simulation-Setup  ]]
+* [[ How to setup on Fedora ]]
 * [[ Benchmarking  ]]
 * [[ LabCeGoR-2020  ]]
 * [[ LabCeGoR-2021  ]]
