@@ -1,3 +1,4 @@
+[[(group 2 wiki)|labcegor22-Group2-doc]]
 # something useful  
 ## git 
 git add .  
