@@ -1,4 +1,4 @@
-[[(group 2)|labcegor22-Group2-doc]]
+[[(group 2 doc)|labcegor22-Group2-doc]]
 # something useful  
 ## git 
 git add .  
