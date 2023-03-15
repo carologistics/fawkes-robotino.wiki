@@ -1,5 +1,5 @@
 # goal tree
 
-# goal
+# goal creation
 
-# expander
+# expand
