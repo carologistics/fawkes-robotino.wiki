@@ -56,6 +56,7 @@ parent goal always in mode selected
 we write expander for it.
 
 c0 runs to end.
+gave the branch to Tarik
 
 endless to make program running for the game, take orde handle order, for now just c0.
 
