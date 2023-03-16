@@ -50,3 +50,12 @@ While creating the goaltree, use salience to control the priority or create the 
 define the wp during the program, assert(...)  
 why should an additional base be paid for a ring?  
 We might use RUN-ENDLESS type goal to realize the task-selection loop. 
+
+## 16,03 notes
+parent goal always in mode selected 
+we write expander for it.
+
+c0 runs to end.
+
+endless to make program running for the game, take orde handle order, for now just c0.
+
