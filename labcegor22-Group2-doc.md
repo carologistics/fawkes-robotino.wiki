@@ -9,12 +9,12 @@ first try, expand parent into several subgoals
 # expand
 condition checking in expander or selector
 
-
 ---
 title: Node
 ---
 flowchart LR
-    Start
+    id
+
 
 ---
 title: Node
