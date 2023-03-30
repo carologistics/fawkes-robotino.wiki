@@ -11,8 +11,7 @@ condition checking in expander or selector
 
 ```mermaid
   graph TD;
-      A-->B;
-      A-->C;
-      B-->D;
-      C-->D;
+      C0-->1;
+      C0-->2;
+      C0-->3;
 ```
