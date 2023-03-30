@@ -11,7 +11,7 @@ condition checking in expander or selector
 
 ```mermaid
   graph TD;
-      C0-->1;
-      C0-->2;
-      C0-->3;
+      C0-ORDER-->BASE-CAP-READY;
+      C0-ORDER-->MOUNT-CAP-THEN-GET-WP-GOAL;
+      C0-ORDER-->INSTRUCT-DS-DELIVER;
 ```
