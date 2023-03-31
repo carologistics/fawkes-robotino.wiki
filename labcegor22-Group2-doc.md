@@ -24,3 +24,6 @@ condition checking in expander or selector
       BUFFER-CAP-DISCARD-GOAL-->BUFFER-CAP-GOAL;
       BUFFER-CAP-DISCARD-GOAL-->DISCARD-GOAL;
 ```
+
+# Remaining Work   
+Robot could be assign dynamiclly
