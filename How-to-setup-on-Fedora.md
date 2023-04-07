@@ -60,7 +60,7 @@ Another Error you will encounter is while running ansible or making fawkes-robot
 
 Inorder to fix it you need to change in `/usr/lib64/pkgconfig/gazebo.pc` all instance of `Boost::` to `boost_`. You can do that by runnin this command as **root**
 ```
-sed -i "s/Boost::/boost_" /usr/lib64/pkgconfig/gazebo.pc
+sed -i "s/Boost::/boost_/g" /usr/lib64/pkgconfig/gazebo.pc
 ```
 
 Run the initial `ansible-pull` again.
