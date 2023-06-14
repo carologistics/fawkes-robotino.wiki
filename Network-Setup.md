@@ -30,7 +30,10 @@ In that case you can hard-reset the AP and start the adoption again.
 This requires to turn on the DHCP server on the Linksys, such that the Ubiquiti AP gets an IP address.
 It should show up in the console, but get stuck on the adoption step. 
 To resolve this, ssh onto the Ubiquiti LR using ubnt@<ip-address> and password ubnt. 
-Then type set-inform http://<ip-address-of-console>:8080/inform. 
+Then type 
+```
+set-inform http://<ip-address-of-console>:8080/inform. 
+```
 This should resolve the adoption problems.
 
 ## Engenius
@@ -38,6 +41,7 @@ This should resolve the adoption problems.
 The Engenius was the predecessor of the Ubiquiti LR AP and should not be used anymore.
 
 Current IP: 172.26.108.2
+
 user/pw: admin/dieirrenivans
 
 In Case of reset: set default gateway to Lynksis, and set static ip to the 172.26.108.2 and netmask: 255.255.255.0.
