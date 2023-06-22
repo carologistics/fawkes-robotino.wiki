@@ -17,7 +17,7 @@ In case of reset: set LAN to static and set IP to above mentioned current IP.
 Current IP: 172.26.108.2
 
 The AP is managed via a unifi console, currently running on the central agent through Docker.
-Navigate to ~/unifi und run podman-compose up to run it.
+Navigate to ~/unifi und run `podman-compose up` to run it.
 
 user/pw: robotino/dieirrenivans
 
