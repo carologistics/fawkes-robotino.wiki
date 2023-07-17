@@ -41,31 +41,3 @@ This should set up the following:
    * The Gazebo RCLL plugins in `~/gazebo-rcll`
    * Bash environment setup in `~/.bashrc` (and `~/.carologistics_bashrc`)
 
-But you will encounter an **npm error**. To resolve it run the following command.
-```
-npm install --force --prefix ~/fawkes-robotino/fawkes/src/plugins/webview/frontend/ ~/fawkes-robotino/fawkes/src/plugins/webview/frontend/
-```
-Run the initial `ansible-pull` again.
-
-Another Error you will encounter is while running ansible or making fawkes-robotino will look similar to this:
-```
-/usr/bin/ld: cannot find -lBoost::thread: No such file or directory
-/usr/bin/ld: cannot find -lBoost::system: No such file or directory
-/usr/bin/ld: cannot find -lBoost::filesystem: No such file or directory
-/usr/bin/ld: cannot find -lBoost::program_options: No such file or directory
-/usr/bin/ld: cannot find -lBoost::regex: No such file or directory
-/usr/bin/ld: cannot find -lBoost::iostreams: No such file or directory
-/usr/bin/ld: cannot find -lBoost::date_time: No such file or directory
-```
-
-Inorder to fix it you need to change in `/usr/lib64/pkgconfig/gazebo.pc` all instance of `Boost::` to `boost_`. You can do that by runnin this command as **root**
-```
-sed -i "s/Boost::/boost_/g" /usr/lib64/pkgconfig/gazebo.pc
-```
-
-Run the initial `ansible-pull` again.
-
-If everything worked you should be able to run `make -j` or single-threaded `make` in the fawkes-robotino directory.
----
-> **_NOTE:_** Depending on your Memory size your Fedora may crash during `make`. Force Reboot and `make` again.
----
