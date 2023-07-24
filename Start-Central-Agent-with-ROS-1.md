@@ -18,6 +18,5 @@ Refbox:
 1. pause until the central agent is ready and continue with the production phase
 
 Central-Agent:
-1. windows 0: `roscore`
-1. windows 1: `cd fawkes-robotino/bin`, 
+1. windows 0: `cd fawkes-robotino/bin`,
                `./off_field_central_agent_start.bash 1 3` [example to start bot 1 and 3]
