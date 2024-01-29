@@ -6,7 +6,7 @@ You need a **Fedora installation**. You can find setup instructuions [here](http
 ### Install ansible
 The default Package for ansible does not contain the required modules. Run:
 ```
-dnf install ansible
+dnf install ansible ansible-collection-community-general.noarch
 ```
 This will install the required ansible modules.
 
