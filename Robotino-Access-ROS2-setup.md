@@ -1,14 +1,7 @@
                                                                                 
 ## 1. ROS2 Setup                                                                
                                                                                 
-- [Install](https://docs.ros.org/en/galactic/Installation/Fedora-Development-Setup.html) the needed dependencies
-- Download ROS2, you can follow the first 2 (Get Ros2 code, rosdep) [instructions](https://docs.ros.org/en/galactic/Installation/Ubuntu-Development-Setup.html#galactic-linux-dev-get-ros2-code).
-- The build command differs from the listed one:                                
-`colcon build --symlink-install --cmake-args -DBUILD_TESTING=OFF`                                                  
-- If you didn't installed ROS1 beforehand you have to ignore the ros1-bridge via:                                      
-`touch src/ros2/ros1_bridge/COLCON_IGNORE`                                                                         
- expected stderr (can be ignored): `3 packages had stderr output: rviz_common rviz_default_plugins rviz_rendering`     
-                                                                                
+- Install ROS 2 either from the official repositories (for Ubuntu) or via our [copr](https://copr.fedorainfracloud.org/coprs/tavie/ros2/) (for Fedora)                                                                  
 ## 2. Setup ssh                                                                        
 - Update /etc/hosts:                                                                                
 `
@@ -29,9 +22,12 @@ Host rb3
 -> Accessing the robots is now possible via `ssh rb(1-3)`                                
 
 ### Further notes:                                                                                
-Starting screen (`sf`) will automaticly start/enter a screen session with 5 shells containing the needed shortcuts already setup to start/use the robotino                                             
-e.g. `./fawkes m-base-full-ros2,m-skiller`                                      
-                                                                                
+Starting screen (`sf`) will automaticly start/enter a screen session with different shells for the needed shortcuts already setup to start/use the robotino                                             
+For further information about how to use screen, see [this cheat sheet](https://gist.github.com/jctosta/af918e1618682638aa82)                                                                   
+
+The screen session supports two different modes, per default a launch with fawkes robotino driver is displayed.
+By pressing `ctrl` + `a` followed by `ctrl` + `e` one can switch to a layout for starting the robotino using the ROS driver.
+To switch back use `ctrl` + `a` followed by `ctrl` + `w`.
                                                                                 
 ## 3. Map/Localization                                                          
                                                                                 
@@ -43,6 +39,4 @@ Frames (X should be exchanges with the wanted robotino nr):
 - Add TF                                                                        
 - Map `/robotinobaseX/global_costmap/costmap`                                   
 - Costmap `/robotinobaseX/global_costmap/map`                                   
-- To be able to use the pose estimate: right click on pos estimate; tool properties; and change the topic to  `/robotinpobaseX/interaction`, also change goal-pose to `/robotinobaseX/goal_pose`
-Common Issues:                                                                  
-- The laserlines are tilting cosntantly while standing still: Restart the Imu by repluging it.                                                                            
+- To be able to use the pose estimate: right click on pos estimate; tool properties; and change the topic to  `/robotinpobaseX/interaction`, also change goal-pose to `/robotinobaseX/goal_pose`                                                                            
