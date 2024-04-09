@@ -30,15 +30,30 @@ For further information about how to use screen, see [this cheat sheet](https://
 The screen session supports two different modes, per default a launch with fawkes robotino driver is displayed.
 By pressing `ctrl` + `a` followed by `ctrl` + `e` one can switch to a layout for starting the robotino using the ROS driver.
 To switch back use `ctrl` + `a` followed by `ctrl` + `w`.
-                                                                                
+
+## 3. vnc session
+
+to launch a vnc session on the robot, first make sure there is a session running:
+```
+vnvserver -list
+```
+If ther is no active Display, start one:
+```
+vncserver
+```
+Now you can connect to the robot from your machine using:
+```
+# vncviewer <robot-name>:<display>
+vncviewer rb1:1
+```
+                                                                              
 ## 3. Map/Localization                                                          
                                                                                 
 To interact with the robotino published messages, the Domain id has to be exported:
 `export ROS_DOMAIN_ID=41`                                                       
 Using rviz2 you should now be able to access the messages and visualize the map, laserlines etc. if setup correctly.
 Frames (X should be exchanges with the wanted robotino nr):                     
-- laserscan: `/robotinobaseX/fawkes_scans/Laser_urg_filtered_360`               
+- laserscan: `/robotinobaseX/fawkes_scans/Laser_urg_filtered_360` or `/robotinobaseX/scan`            
 - Add TF                                                                        
 - Map `/robotinobaseX/global_costmap/costmap`                                   
-- Costmap `/robotinobaseX/global_costmap/map`                                   
-- To be able to use the pose estimate: right click on pos estimate; tool properties; and change the topic to  `/robotinpobaseX/interaction`, also change goal-pose to `/robotinobaseX/goal_pose`                                                                            
+- Costmap `/robotinobaseX/global_costmap/map`                    
