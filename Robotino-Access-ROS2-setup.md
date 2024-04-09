@@ -35,7 +35,7 @@ To switch back use `ctrl` + `a` followed by `ctrl` + `w`.
 
 to launch a vnc session on the robot, first make sure there is a session running:
 ```
-vnvserver -list
+vncserver -list
 ```
 If ther is no active Display, start one:
 ```
