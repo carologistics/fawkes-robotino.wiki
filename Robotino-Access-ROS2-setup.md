@@ -4,20 +4,22 @@
 - Install ROS 2 either from the official repositories (for Ubuntu) or via our [copr](https://copr.fedorainfracloud.org/coprs/tavie/ros2/) (for Fedora)                                                                  
 ## 2. Setup ssh                                                                        
 - Update /etc/hosts:                                                                                
-`
+```
 172.26.108.81 robotino-base-1 rb1                                                                                     
 172.26.108.82 robotino-base-2 rb2                                                                                      
-172.26.108.83 robotino-base-3 rb3`                                                                                     
+172.26.108.83 robotino-base-3 rb3
+```                                                                                   
 
 - Update ~/.ssh/config:                                                                                                     
-`                                                                                                                      
+```                                                                                                                      
 Host rb1                                                                                                               
  User robotino                                                                 
 Host rb2                                                                        
  User robotino                                                                 
 Host rb3                                                                        
  User robotino                                                                 
-`                                                                               
+```
+- Copy your identity to a robot for passwordless login                                                                               
 `ssh-copy-id rb3`                                                                 
 -> Accessing the robots is now possible via `ssh rb(1-3)`                                
 
