@@ -12,15 +12,36 @@ On the lab machine:
 
 1. Run ansible:
 
-       ansible-pull -i localhost, -U git@github.com:carologistics/ansible.git -C common/caros_2023_start --skip-tags packages,services,gazebo simulation-setup.yml
+       ansible-pull -i localhost, -U git@github.com:carologistics/ansible.git--skip-tags packages,services,gazebo simulation-setup.yml
 
    This should set up the following:
    * The fawkes-robotino repository in `~/fawkes-robotino`
-   * The ROS workspace in `~/catkin_ws`
    * The RefBox in `~/rcll-refbox`
-   * The Gazebo RCLL plugins in `~/gazebo-rcll`
    * Bash environment setup in `~/.bashrc` (and `~/.carologistics_bashrc`)
 
+## Skiller simulator
+There are two options to simulate the agent:
+* Skiller simulation, where most components are mocked away.
+  * Only the CLIPS Executive actually runs
+  * Skills are simulated by blocking for a fixed amount of time; a skill always succeeds
+  * To see what's going on: Use webview, refbox, log files
+
+### Central Agent Skiller Simulation
+
+    ./gazsim.bash -o  --mongodb -m m-skill-sim --central-agent m-central-clips-exec --refbox-args "--cfg-mps mps/mockup_mps.yaml"
+
+Alternativeley, the `frcss` macro should also do the same.
+
+### Automated Simulation Tests
+
+The development workflow can be supported by automated agent tests. Agents may define test scenarios (see https://github.com/carologistics/fawkes-robotino/blob/master/src/clips-specs/rcll-central/simtest.clp), which can be run via the supplied sceipts in the tests.d/ directory (see https://github.com/carologistics/fawkes-robotino/blob/master/tests.d/cx-central-simtest.bash).
+The `make` target `integration-test`automatically runs all scripts from `test.d/` and is invoked within our buildkite pipeline.
+
+Any log output is put into `tests.out.d/`, you can observe the running simtest using `tmux a -t gazsim`
+
+Feel free to define your own testbeds to test the core functions of your agents conveniently!
+
+# Outdated Stuff
 ## Skiller simulator
 There are two options to simulate the agent:
 * Gazebo simulation with a full physical simulation of the robot.
@@ -59,3 +80,5 @@ $FAWKES_DIR/bin/./gazsim.bash -x kill; $FAWKES_DIR/bin/./gazsim.bash -o  --mongo
 }
 
 ```
+
+
