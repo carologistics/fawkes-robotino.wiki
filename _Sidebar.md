@@ -1,14 +1,18 @@
-* [[ Home ]]
-* [Protocols](Protocol)
-* [[ Current-Merge-List  ]]
-* [[ KBSG-VNC  ]]
-* [[ Expert-Talk-Slides  ]]
-* [[ Simulation-Setup  ]]
+[[ Home ]]
+Guides
+* [[Usage]]
 * [[ How to setup on Fedora ]]
-* [[ Benchmarking  ]]
-* [[ LabCeGoR-2020  ]]
-* [[ LabCeGoR-2021  ]]
-* [[ LabCeGoR-2022  ]]
+* [[ Simulation-Setup  ]]
+* [[ KBSG-VNC  ]]
 * [[ Workflows ]]
 * [[ Recording-Conveyor-Models ]]
 * [[ Miscellaneous]]
+* [[ Benchmarking  ]]
+
+Other Stuff
+* [Protocols](Protocol)
+* [[ Current-Merge-List  ]]
+* [[ Expert-Talk-Slides  ]]
+* [[ LabCeGoR-2020  ]]
+* [[ LabCeGoR-2021  ]]
+* [[ LabCeGoR-2022  ]]
