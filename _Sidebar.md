@@ -3,6 +3,7 @@
 Guides
 * [[Usage]]
 * [[ How to setup on Fedora ]]
+* [[ General Installation ]]
 * [[ Simulation-Setup  ]]
 * [[ KBSG-VNC  ]]
 * [[ Workflows ]]
