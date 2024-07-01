@@ -1,4 +1,4 @@
-This guide describes how to setup fawkes-robotino using ansible on Fedora (37).
+This guide describes how to setup fawkes-robotino using ansible on Fedora (40).
 
 # Prerequisites
 You need a **Fedora installation**. You can find setup instructuions [here](https://docs.fedoraproject.org/en-US/fedora/latest/getting-started/)
