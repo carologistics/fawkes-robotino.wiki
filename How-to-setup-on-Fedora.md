@@ -31,13 +31,5 @@ ssh-keyscan github.com >> ~/.ssh/known_hosts
 ```
 
 ### Run AnsibleRun ansible:
-```
-ansible-pull -i localhost, -U git@github.com:carologistics/ansible.git -C common/caros_2023_start --skip-tags simulation,gazebo -K simulation-setup.yml
-```
-This should set up the following:
-   * The fawkes-robotino repository in `~/fawkes-robotino`
-   * The ROS workspace in `~/catkin_ws`
-   * The RefBox in `~/rcll-refbox`
-   * The Gazebo RCLL plugins in `~/gazebo-rcll`
-   * Bash environment setup in `~/.bashrc` (and `~/.carologistics_bashrc`)
+t.b.d.
 
